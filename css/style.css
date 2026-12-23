@@ -4,3 +4,8 @@
 @media(max-width:480px){.shell{padding-top:18px}.topbar{margin-bottom:28px}.actions{grid-template-columns:1fr}.scorecard{grid-template-columns:1fr}.scorecard p{grid-column:1}.orb{width:132px;height:132px}.question h2{min-height:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
 .trust .order{color:#bda7ff;font-size:.84rem;font-weight:800;line-height:1.45}
+
+[data-domain="fortune"] .card { background: var(--t-surface); }
+[data-domain="fortune"] .option { background: var(--t-raised); border-color: var(--t-line-strong); }
+[data-domain="fortune"] .option.selected { background: var(--t-tint); border-color: var(--t-accent); }
+[data-domain="fortune"] .trust .order { color: var(--t-accent-ink); }
