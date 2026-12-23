@@ -116,5 +116,10 @@
     "text": "Try this ten-scene color-palette game.",
     "success": "Link copied.",
     "unavailable": "Sharing is unavailable."
+  },
+  "help": {
+    "title": "What to do with your colors",
+    "p1": "Ten scenes hand out 40 points in total, so a clear winner means you kept returning to similar scenes, while a close runner-up means your picks were mixed. Both colors are shown at the end.",
+    "p2": "Go with your first reaction; there is no better answer. You can use the palette for a phone background, an outfit or a room corner, or ask a friend to play and compare which scenes you each chose."
   }
 }

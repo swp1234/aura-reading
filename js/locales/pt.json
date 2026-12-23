@@ -116,5 +116,10 @@
     "text": "Experimente este jogo de paletas com dez cenas.",
     "success": "Link copiado.",
     "unavailable": "Não foi possível compartilhar."
+  },
+  "help": {
+    "title": "O que fazer com as suas cores",
+    "p1": "As dez cenas distribuem 40 pontos no total. Um vencedor claro mostra que você voltou a cenas parecidas; um segundo lugar próximo mostra escolhas variadas. No fim, as duas cores aparecem.",
+    "p2": "Não há resposta melhor, então siga a primeira reação. Use a paleta no fundo do celular, na roupa ou em um canto do quarto, ou convide alguém para jogar e comparem as cenas escolhidas."
   }
 }

@@ -116,5 +116,10 @@
     "text": "Essayez ce jeu de palettes en dix scènes.",
     "success": "Lien copié.",
     "unavailable": "Partage indisponible."
+  },
+  "help": {
+    "title": "Que faire de vos couleurs",
+    "p1": "Les dix scènes répartissent 40 points au total. Un gagnant net signifie que vous êtes revenu à des scènes proches ; un second tout près montre des choix variés. Les deux couleurs s’affichent à la fin.",
+    "p2": "Il n’y a pas de meilleure réponse : suivez votre première réaction. Utilisez la palette pour un fond d’écran, une tenue ou un coin de pièce, ou faites jouer quelqu’un et comparez les scènes choisies."
   }
 }

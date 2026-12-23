@@ -116,5 +116,10 @@
     "text": "Probiere dieses Farbpaletten-Spiel mit zehn Szenen.",
     "success": "Link kopiert.",
     "unavailable": "Teilen ist nicht verfügbar."
+  },
+  "help": {
+    "title": "Was du mit deinen Farben machen kannst",
+    "p1": "Zehn Szenen verteilen insgesamt 40 Punkte. Ein klarer Sieger heißt, dass du oft ähnliche Szenen gewählt hast; ein knapper zweiter Platz zeigt eine gemischte Auswahl. Am Ende siehst du beide Farben.",
+    "p2": "Es gibt keine bessere Antwort, also folge dem ersten Gefühl. Nutze die Palette für den Handyhintergrund, ein Outfit oder eine Zimmerecke, oder lass jemanden mitspielen und vergleicht eure Szenen."
   }
 }

@@ -116,5 +116,10 @@
     "text": "Bu on sahneli renk paleti oyununu dene.",
     "success": "Bağlantı kopyalandı.",
     "unavailable": "Paylaşım kullanılamıyor."
+  },
+  "help": {
+    "title": "Renklerinizle neler yapabilirsiniz",
+    "p1": "On sahne toplam 40 puan dağıtır. Açık ara bir birinci, benzer sahneleri seçtiğinizi; yakın bir ikinci ise seçimlerinizin karışık olduğunu gösterir. Sonunda iki renk de görünür.",
+    "p2": "Daha iyi bir yanıt yoktur, ilk tepkinize uyun. Paleti telefon arka planında, kıyafette ya da odanızın bir köşesinde kullanın veya bir arkadaşınıza oynatıp seçtiğiniz sahneleri karşılaştırın."
   }
 }

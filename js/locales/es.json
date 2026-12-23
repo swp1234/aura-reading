@@ -116,5 +116,10 @@
     "text": "Prueba este juego de paletas de diez escenas.",
     "success": "Enlace copiado.",
     "unavailable": "No se puede compartir."
+  },
+  "help": {
+    "title": "Qué hacer con tus colores",
+    "p1": "Las diez escenas reparten 40 puntos en total. Un ganador claro indica que volviste a escenas parecidas; un segundo puesto cercano, que tus elecciones fueron variadas. Al final ves ambos colores.",
+    "p2": "No hay respuestas mejores, así que sigue tu primera reacción. Usa la paleta en el fondo del móvil, la ropa o un rincón de tu cuarto, o invita a alguien a jugar y comparad las escenas elegidas."
   }
 }

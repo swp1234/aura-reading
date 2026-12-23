@@ -116,5 +116,10 @@
     "text": "Coba permainan palet warna sepuluh adegan ini.",
     "success": "Tautan disalin.",
     "unavailable": "Berbagi tidak tersedia."
+  },
+  "help": {
+    "title": "Apa yang bisa dilakukan dengan warna Anda",
+    "p1": "Sepuluh adegan membagi total 40 poin. Pemenang yang jelas berarti Anda terus memilih adegan serupa, sedangkan posisi kedua yang dekat berarti pilihan Anda beragam. Kedua warna tampil di akhir.",
+    "p2": "Tidak ada jawaban yang lebih baik, jadi ikuti reaksi pertama. Pakai paletnya untuk latar ponsel, pakaian, atau sudut kamar, atau ajak teman bermain lalu bandingkan adegan yang dipilih."
   }
 }
