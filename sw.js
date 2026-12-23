@@ -1,5 +1,5 @@
-const CACHE='aura-reading-v3-fortune-theme',V='?v=20260905-1',BASE='/aura-reading/';
+const CACHE='aura-reading-v4-fortune-theme',V='?v=20260905-1',BASE='/aura-reading/';
 const ASSETS=[BASE,BASE+'index.html',BASE+'css/style.css'+V,BASE+'js/app.js'+V,BASE+'js/i18n.js'+V,...['ko','en','zh','hi','ru','ja','es','pt','id','tr','de','fr'].map(x=>BASE+'js/locales/'+x+'.json'+V),BASE+'manifest.json'+V,BASE+'icon-192.svg',BASE+'icon-512.svg'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)));self.skipWaiting()});
-self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))));self.clients.claim()});
+self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('aura-reading-')&&key!==CACHE).map(key=>caches.delete(key)))));self.clients.claim()});
 self.addEventListener('fetch',event=>{if(event.request.method!=='GET'||!event.request.url.startsWith(self.location.origin))return;event.respondWith(caches.match(event.request).then(cached=>{const network=fetch(event.request).then(response=>{if(response&&response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy))}return response}).catch(()=>cached);return cached||network}))});
