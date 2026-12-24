@@ -90,14 +90,14 @@
     }
   },
   "palette": {
-    "ruby": "Yakut Kirmizisi",
+    "ruby": "Yakut Kırmızısı",
     "ocean": "Okyanus Mavisi",
     "golden": "Altın Sarısı",
     "emerald": "Zümrüt Yeşili",
     "violet": "Eflatun Moru",
-    "crystal": "Kristal Beyazi",
+    "crystal": "Kristal Beyazı",
     "nebula": "Bulutsu Pembesi",
-    "obsidian": "Obsidyen Siyahi"
+    "obsidian": "Obsidyen Siyahı"
   },
   "result": {
     "kicker": "Oyun paletin",
