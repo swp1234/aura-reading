@@ -19,74 +19,74 @@
   "quiz": {
     "label": "PERGUNTA",
     "q1": {
-      "text": "Quando voce fecha os olhos e respira fundo, o que voce ve?",
-      "opt0": "Chamas dancando na escuridao",
-      "opt1": "Um oceano profundo e infinito ate o horizonte",
+      "text": "Quando você fecha os olhos e respira fundo, o que você vê?",
+      "opt0": "Chamas dançando na escuridão",
+      "opt1": "Um oceano profundo e infinito até o horizonte",
       "opt2": "Um campo ensolarado cheio de flores silvestres",
-      "opt3": "Galaxias girando e estrelas distantes"
+      "opt3": "Galáxias girando e estrelas distantes"
     },
     "q2": {
-      "text": "Um desconhecido senta ao seu lado e comeca a chorar. Qual e seu instinto?",
-      "opt0": "Sinto a dor profundamente e quero consola-lo",
-      "opt1": "Analiso a situacao para oferecer ajuda pratica",
-      "opt2": "Tento alegra-lo com calor humano e bom humor",
-      "opt3": "Respeito o espaco, mas envio boas energias em silencio"
+      "text": "Um desconhecido senta ao seu lado e começa a chorar. Qual é seu instinto?",
+      "opt0": "Sinto a dor profundamente e quero consolá-lo",
+      "opt1": "Analiso a situação para oferecer ajuda prática",
+      "opt2": "Tento alegrá-lo com calor humano e bom humor",
+      "opt3": "Respeito o espaço, mas envio boas energias em silêncio"
     },
     "q3": {
       "text": "Que tipo de clima fala com sua alma?",
       "opt0": "Uma tempestade com raios -- intensa, poderosa, eletrizante",
       "opt1": "Chuva suave na janela -- calmante e introspectiva",
-      "opt2": "Por do sol dourado pintando o ceu em tons quentes",
+      "opt2": "Pôr do sol dourado pintando o céu em tons quentes",
       "opt3": "Neblina matinal -- misteriosa e serena"
     },
     "q4": {
-      "text": "Se sua vida fosse uma musica, como ela soaria?",
-      "opt0": "Uma sinfonia orquestral epica -- grandiosa e apaixonada",
+      "text": "Se sua vida fosse uma música, como ela soaria?",
+      "opt0": "Uma sinfonia orquestral épica -- grandiosa e apaixonada",
       "opt1": "Uma melodia de piano tocante -- profunda e emocional",
       "opt2": "Sons da natureza com sinos suaves -- tranquila",
-      "opt3": "Musica eletronica ambiente -- futurista e unica"
+      "opt3": "Música eletrônica ambiente -- futurista e única"
     },
     "q5": {
-      "text": "Voce encontra uma caixa antiga trancada. O que voce faz?",
+      "text": "Você encontra uma caixa antiga trancada. O que você faz?",
       "opt0": "Abro na hora -- preciso saber o que tem dentro",
       "opt1": "Estudo a fechadura e procuro a chave metodicamente",
       "opt2": "Seguro perto de mim e tento sentir o que tem dentro",
-      "opt3": "Deixo como esta. Alguns segredos devem permanecer ocultos"
+      "opt3": "Deixo como está. Alguns segredos devem permanecer ocultos"
     },
     "q6": {
       "text": "O que mais drena sua energia?",
-      "opt0": "Ficar preso na rotina sem emocao",
+      "opt0": "Ficar preso na rotina sem emoção",
       "opt1": "Conversas superficiais que nunca aprofundam",
       "opt2": "Conflitos e ambientes negativos",
       "opt3": "Ser obrigado a me encaixar e esconder quem eu sou"
     },
     "q7": {
-      "text": "Voce acorda com um superpoder. Qual combina mais com voce?",
+      "text": "Você acorda com um superpoder. Qual combina mais com você?",
       "opt0": "Curar as pessoas com um toque",
       "opt1": "Ler mentes e enxergar a verdade",
-      "opt2": "Inspirar outros com confianca inabalavel",
+      "opt2": "Inspirar outros com confiança inabalável",
       "opt3": "Metamorfose -- me transformar em qualquer coisa que eu imaginar"
     },
     "q8": {
-      "text": "Qual e sua relacao com a solidao?",
-      "opt0": "Preciso dela -- e quando eu recarrego minhas energias",
-      "opt1": "Gosto de equilibrio -- um pouco sozinho, um pouco social",
-      "opt2": "Prefiro companhia, mas aprecio momentos de reflexao",
+      "text": "Qual é sua relação com a solidão?",
+      "opt0": "Preciso dela -- é quando eu recarrego minhas energias",
+      "opt1": "Gosto de equilíbrio -- um pouco sozinho, um pouco social",
+      "opt2": "Prefiro companhia, mas aprecio momentos de reflexão",
       "opt3": "Me energizo com pessoas -- quanto mais, melhor"
     },
     "q9": {
-      "text": "Um sonho se repete sempre. Sobre o que e?",
-      "opt0": "Voando por ceus iluminados por auroras sobre montanhas",
-      "opt1": "Mergulhando em um reino subaquatico luminoso",
-      "opt2": "Dancando em um jardim de rosas sob a luz das estrelas",
-      "opt3": "De pe na beira de um vulcao, sem medo"
+      "text": "Um sonho se repete sempre. Sobre o que é?",
+      "opt0": "Voando por céus iluminados por auroras sobre montanhas",
+      "opt1": "Mergulhando em um reino subaquático luminoso",
+      "opt2": "Dançando em um jardim de rosas sob a luz das estrelas",
+      "opt3": "De pé na beira de um vulcão, sem medo"
     },
     "q10": {
       "text": "Escolha a palavra que mais parece com o seu lar:",
-      "opt0": "Paixao",
+      "opt0": "Paixão",
       "opt1": "Sabedoria",
       "opt2": "Harmonia",
-      "opt3": "Misterio"
+      "opt3": "Mistério"
     }
   },
   "palette": {
@@ -94,7 +94,7 @@
     "ocean": "Azul Oceano",
     "golden": "Dourado Solar",
     "emerald": "Verde Esmeralda",
-    "violet": "Violeta Purpura",
+    "violet": "Violeta Púrpura",
     "crystal": "Branco Cristal",
     "nebula": "Rosa Nebulosa",
     "obsidian": "Negro Obsidiana"
