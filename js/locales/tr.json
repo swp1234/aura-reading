@@ -34,28 +34,28 @@
     },
     "q3": {
       "text": "Hangi hava seni en çok çeker?",
-      "opt0": "Gök gürültüsü fırtınası: ham, güçlü, elektrikli",
-      "opt1": "Camda yumuşak yağmur: sakinleştirici ve iç gözlemci",
-      "opt2": "Gökyüzünü sıcak tonlarla boyayan altın gün batımı",
+      "opt0": "Gök gürültülü fırtına: vahşi ve güçlü",
+      "opt1": "Camda yumuşak yağmur: sakin ve içe dönük",
+      "opt2": "Gökyüzünü sıcak tonlarla boyayan altın rengi gün batımı",
       "opt3": "Sabah sisi: gizemli ve huzurlu"
     },
     "q4": {
-      "text": "Hayatın bir müzik parçası olsaydı, nasıl duyulurdu?",
+      "text": "Hayatın bir müzik parçası olsaydı nasıl duyulurdu?",
       "opt0": "Epik bir orkestra senfonisi: görkemli ve tutkulu",
-      "opt1": "Etkileyici bir piyano melodisi: derin ve duygusal",
-      "opt2": "Doğa sesleri ve yumuşak çıngıraklarla: huzur verici",
+      "opt1": "Bir piyano melodisi: derin ve duygusal",
+      "opt2": "Yumuşak çanlar ve doğa sesleri: huzur verici",
       "opt3": "Elektronik ambient müzik: futuristik ve benzersiz"
     },
     "q5": {
       "text": "Kilitli eski bir kutu buldun. Ne yaparsın?",
-      "opt0": "Hemen açarım: içinde ne var bilmem lazım",
-      "opt1": "Kilidi inceler, anahtarı metodik şekilde ararım",
+      "opt0": "Hemen açarım: içinde ne olduğunu bilmem lazım",
+      "opt1": "Kilidi inceler, anahtarı adım adım ararım",
       "opt2": "Yakınımda tutar, içinde ne olduğunu hissetmeye çalışırım",
       "opt3": "Olduğu gibi bırakırım. Bazı sırlar gizli kalmalı"
     },
     "q6": {
       "text": "Enerjini en çok ne tüketiyor?",
-      "opt0": "Heyecan olmadan rutine saplanmak",
+      "opt0": "Heyecansız bir rutine sıkışıp kalmak",
       "opt1": "Asla derinleşmeyen yüzeysel sohbetler",
       "opt2": "Çatışma ve olumsuz ortamlar",
       "opt3": "Uyum sağlamaya ve kendimi gizlemeye zorlanmak"
@@ -63,16 +63,16 @@
     "q7": {
       "text": "Bir süper güçle uyanıyorsun. Hangisi sana en çok uyar?",
       "opt0": "Dokunarak başkalarına şifa vermek",
-      "opt1": "Zihin okuma ve gerçeği görme",
-      "opt2": "Sarsılmaz özgüvenle başkalarını ilham etmek",
+      "opt1": "Zihin okumak ve gerçeği görmek",
+      "opt2": "Sarsılmaz özgüvenle başkalarına ilham vermek",
       "opt3": "Şekil değiştirme: hayal ettiğim her şeye dönüşmek"
     },
     "q8": {
       "text": "Yalnızlıkla ilişkin nasıl?",
-      "opt0": "Ona ihtiyacım var: enerji topladığım zamanlar yalnızken",
-      "opt1": "Denge severim: biraz yalnızlık, biraz sosyallik",
-      "opt2": "Birlikte olmayı tercih ederim ama sessiz düşünceyi de severim",
-      "opt3": "İnsanlarla enerji topluyorum: ne kadar çok, o kadar iyi"
+      "opt0": "Ona ihtiyacım var: yalnızken enerji toplarım",
+      "opt1": "Dengeyi severim: biraz yalnızlık, biraz sosyallik",
+      "opt2": "İnsanlarla olmayı tercih ederim ama sessizce düşünmeyi de severim",
+      "opt3": "İnsanlardan enerji alırım: ne kadar kalabalık, o kadar iyi"
     },
     "q9": {
       "text": "Tekrarlayan bir rüya görüyorsun. Ne hakkında?",
@@ -106,7 +106,7 @@
     "formula": "Her yanıt ana renge 3, ikincil renge 1 puan ekler. Eşitlikte gösterilen sıra kullanılır.",
     "boundary": "Renklerin anlamı, yazarın seçeneklere bakarak yazdığı eğlencelik bir yorumdur. Burada ne aura ne de kişilik okunur.",
     "next": "Bir sonraki adımı seç",
-    "reflection": "Rehberli düşünme yap",
+    "reflection": "Rehberli düşünmeyi dene",
     "coffee": "MBTI Şehir Testi",
     "retry": "Tekrar oyna"
   },
@@ -114,12 +114,12 @@
     "button": "Tarafsız bağlantıyı paylaş",
     "text": "Bu on sahneli renk paleti oyununu dene.",
     "success": "Bağlantı kopyalandı.",
-    "unavailable": "Paylaşım kullanılamıyor."
+    "unavailable": "Şu an paylaşılamıyor."
   },
   "help": {
-    "title": "Renklerinizle neler yapabilirsiniz",
-    "p1": "On sahne toplam 40 puan dağıtır. Açık ara bir birinci, benzer sahneleri seçtiğinizi; yakın bir ikinci ise seçimlerinizin karışık olduğunu gösterir. Sonunda iki renk de görünür.",
-    "p2": "Daha iyi bir yanıt yoktur, ilk tepkinize uyun. Paleti telefon arka planında, kıyafette ya da odanızın bir köşesinde kullanın veya bir arkadaşınıza oynatıp seçtiğiniz sahneleri karşılaştırın."
+    "title": "Renklerinle neler yapabilirsin",
+    "p1": "On sahne toplam 40 puan dağıtır. Açık ara bir birinci, benzer sahneleri seçtiğini; yakın bir ikinci ise seçimlerinin karışık olduğunu gösterir. Sonunda iki renk de görünür.",
+    "p2": "Daha iyi bir yanıt yok, ilk tepkine uy. Paleti telefon arka planında, kıyafetinde ya da odanın bir köşesinde kullan. Bir arkadaşına da oynatıp seçtiğiniz sahneleri karşılaştırabilirsin."
   },
   "reading": {
     "map": "40 puanın nasıl dağıldı",

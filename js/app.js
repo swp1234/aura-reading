@@ -107,7 +107,7 @@
   async function saveImage(){
     if(!last.length)return;
     try{
-      await document.fonts?.ready;
+      if(document.fonts?.ready)await Promise.race([document.fonts.ready,new Promise(done=>setTimeout(done,1500))]); // a font server that never answers must not block saving
       const blob=await new Promise(resolve=>paintImage().toBlob(resolve,'image/png'));if(!blob)throw Error('empty image');
       const link=document.createElement('a'),url=URL.createObjectURL(blob);link.href=url;link.download='aura-color-studio.png';document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),4000);
       $('share-status').textContent=t('image.saved');trackOnce('aura_image_save');

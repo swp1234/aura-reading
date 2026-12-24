@@ -13,7 +13,7 @@
     "title": "Tes Warna Aura",
     "subtitle": "Pilih adegan yang paling menarik dalam sepuluh pertanyaan imajinatif.",
     "method": "Metode: tiap pilihan memberi 3 poin ke satu palet dan 1 ke palet lain. Skor tertinggi menang; seri mengikuti urutan tampilan.",
-    "boundary": "Ini permainan hiburan buatan penulis. Tidak mendeteksi aura, medan energi, kepribadian, kecocokan, atau kondisi mental.",
+    "boundary": "Ini permainan hiburan buatan penulis. Permainan ini tidak mendeteksi aura, medan energi, kepribadian, kecocokan, atau kondisi mental.",
     "start": "Mulai permainan warna"
   },
   "quiz": {
@@ -34,24 +34,24 @@
     },
     "q3": {
       "text": "Cuaca seperti apa yang paling menarik bagimu?",
-      "opt0": "Badai petir: mentah, penuh kekuatan, elektrik",
-      "opt1": "Hujan lembut di jendela: menenangkan dan introspektif",
+      "opt0": "Badai petir: liar dan penuh kekuatan",
+      "opt1": "Hujan lembut di jendela: tenang dan bikin merenung",
       "opt2": "Matahari terbenam keemasan melukis langit dengan warna hangat",
       "opt3": "Kabut pagi yang samar: misterius dan damai"
     },
     "q4": {
       "text": "Jika hidupmu adalah sebuah lagu, seperti apa bunyinya?",
       "opt0": "Simfoni orkestra epik: megah dan penuh gairah",
-      "opt1": "Melodi piano yang menghantui: dalam dan emosional",
+      "opt1": "Melodi piano: dalam dan emosional",
       "opt2": "Suara alam berpadu lonceng lembut: tenteram",
       "opt3": "Musik elektronik ambient: futuristik dan unik"
     },
     "q5": {
       "text": "Kamu menemukan kotak kuno yang terkunci. Apa yang kamu lakukan?",
-      "opt0": "Buka paksa sekarang juga: aku harus tahu isinya",
-      "opt1": "Pelajari kuncinya, cari cara membukanya secara metodis",
-      "opt2": "Peluk erat dan coba rasakan apa yang ada di dalamnya",
-      "opt3": "Biarkan saja. Beberapa rahasia memang seharusnya tersembunyi"
+      "opt0": "Langsung kubuka: aku harus tahu isinya",
+      "opt1": "Kupelajari gemboknya dan kucari kuncinya selangkah demi selangkah",
+      "opt2": "Kupeluk erat dan kucoba merasakan apa yang ada di dalamnya",
+      "opt3": "Kubiarkan saja. Beberapa rahasia memang sebaiknya tetap tersembunyi"
     },
     "q6": {
       "text": "Apa yang paling menguras energimu?",
@@ -69,13 +69,13 @@
     },
     "q8": {
       "text": "Bagaimana hubunganmu dengan kesendirian?",
-      "opt0": "Aku membutuhkannya: waktu sendiri adalah saat aku mengisi ulang energi",
+      "opt0": "Aku membutuhkannya: saat sendiri, energiku terisi lagi",
       "opt1": "Aku suka keseimbangan: kadang sendiri, kadang bersosialisasi",
-      "opt2": "Aku lebih suka ditemani tapi menikmati refleksi tenang",
-      "opt3": "Aku bersemangat di keramaian: semakin banyak orang, semakin baik"
+      "opt2": "Aku lebih suka ditemani, tapi juga menikmati waktu merenung yang tenang",
+      "opt3": "Aku dapat energi dari orang lain: makin ramai, makin baik"
     },
     "q9": {
-      "text": "Sebuah mimpi terus berulang. Tentang apa mimpi itu?",
+      "text": "Kamu terus mengalami mimpi yang sama. Tentang apa mimpi itu?",
       "opt0": "Terbang melintasi langit aurora di atas pegunungan",
       "opt1": "Menyelam ke kerajaan bawah laut yang bercahaya",
       "opt2": "Menari di taman mawar di bawah cahaya bintang",
@@ -102,10 +102,10 @@
   "result": {
     "kicker": "Palet permainanmu",
     "top": "Palet teratas",
-    "runner": "Peringkat kedua",
+    "runner": "Palet kedua",
     "formula": "Setiap jawaban memberi 3 poin ke warna utama dan 1 ke warna sekunder. Seri mengikuti urutan tampilan.",
     "boundary": "Arti warna adalah tafsiran main-main yang ditulis pembuatnya dari pilihan jawaban. Tidak ada aura atau kepribadian yang dibaca di sini.",
-    "next": "Pilih langkah berikut",
+    "next": "Pilih langkah berikutnya",
     "reflection": "Coba refleksi terpandu",
     "coffee": "Tes Kota MBTI",
     "retry": "Main lagi"
@@ -113,13 +113,13 @@
   "share": {
     "button": "Bagikan tautan netral",
     "text": "Coba permainan palet warna sepuluh adegan ini.",
-    "success": "Tautan disalin.",
-    "unavailable": "Berbagi tidak tersedia."
+    "success": "Tautan sudah disalin.",
+    "unavailable": "Belum bisa dibagikan saat ini."
   },
   "help": {
-    "title": "Apa yang bisa dilakukan dengan warna Anda",
-    "p1": "Sepuluh adegan membagi total 40 poin. Pemenang yang jelas berarti Anda terus memilih adegan serupa, sedangkan posisi kedua yang dekat berarti pilihan Anda beragam. Kedua warna tampil di akhir.",
-    "p2": "Tidak ada jawaban yang lebih baik, jadi ikuti reaksi pertama. Pakai paletnya untuk latar ponsel, pakaian, atau sudut kamar, atau ajak teman bermain lalu bandingkan adegan yang dipilih."
+    "title": "Apa yang bisa kamu lakukan dengan warnamu",
+    "p1": "Sepuluh adegan membagi total 40 poin. Pemenang yang jelas berarti kamu terus memilih adegan serupa, sedangkan posisi kedua yang dekat berarti pilihanmu beragam. Kedua warna tampil di akhir.",
+    "p2": "Tidak ada jawaban yang lebih baik, jadi ikuti reaksi pertamamu. Pakai paletnya untuk latar ponsel, pakaian, atau sudut kamar, atau ajak teman bermain lalu bandingkan adegan yang dipilih."
   },
   "reading": {
     "map": "Pembagian 40 poinmu",
