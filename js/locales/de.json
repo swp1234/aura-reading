@@ -27,28 +27,28 @@
     },
     "q2": {
       "text": "Ein Fremder setzt sich neben dich und beginnt zu weinen. Was ist dein Instinkt?",
-      "opt0": "Ich fühle ihren Schmerz zutiefst und möchte sie trösten",
+      "opt0": "Ich fühle den Schmerz mit und möchte trösten",
       "opt1": "Ich analysiere die Situation, um praktische Hilfe anzubieten",
-      "opt2": "Ich versuche, ihre Stimmung mit Wärme und Humor aufzuhellen",
-      "opt3": "Ich respektiere ihren Raum, aber sende still gute Energie"
+      "opt2": "Ich versuche, die Stimmung mit Wärme und Humor aufzuhellen",
+      "opt3": "Ich halte Abstand und lasse der Person still ihren Raum"
     },
     "q3": {
-      "text": "Welche Art von Wetter spricht zu deiner Seele?",
-      "opt0": "Ein Gewitter -- roh, kraftvoll, elektrisch",
-      "opt1": "Sanfter Regen am Fenster -- beruhigend und introspektiv",
+      "text": "Welches Wetter zieht dich am meisten an?",
+      "opt0": "Ein Gewitter: roh, kraftvoll, elektrisch",
+      "opt1": "Sanfter Regen am Fenster: beruhigend und introspektiv",
       "opt2": "Goldener Sonnenuntergang, der den Himmel in warmen Tönen malt",
-      "opt3": "Nebliger Morgennebel -- geheimnisvoll und ruhig"
+      "opt3": "Morgennebel: geheimnisvoll und ruhig"
     },
     "q4": {
       "text": "Wenn dein Leben ein Musikstück wäre, wie würde es klingen?",
-      "opt0": "Eine epische Orchestersinfonnie -- grandios und leidenschaftlich",
-      "opt1": "Eine eindringliche Klaviermelodie -- tief und emotional",
-      "opt2": "Naturgeräusche gemischt mit sanften Glockenspielen -- friedlich",
-      "opt3": "Elektronische Ambient-Musik -- futuristisch und einzigartig"
+      "opt0": "Eine epische Orchestersinfonie: grandios und leidenschaftlich",
+      "opt1": "Eine eindringliche Klaviermelodie: tief und emotional",
+      "opt2": "Naturgeräusche gemischt mit sanften Glockenspielen: friedlich",
+      "opt3": "Elektronische Ambient-Musik: futuristisch und einzigartig"
     },
     "q5": {
       "text": "Du findest eine alte verschlossene Kiste. Was machst du?",
-      "opt0": "Breche sie sofort auf -- ich muss es wissen",
+      "opt0": "Breche sie sofort auf: ich muss es wissen",
       "opt1": "Untersuche das Schloss, finde methodisch den Schlüssel",
       "opt2": "Halte sie nah und versuche zu fühlen, was drinnen ist",
       "opt3": "Lasse sie. Manche Geheimnisse sollten verborgen bleiben"
@@ -65,14 +65,14 @@
       "opt0": "Andere mit einer Berührung heilen",
       "opt1": "Gedanken lesen und die Wahrheit sehen",
       "opt2": "Andere mit unerschütterlichem Selbstvertrauen inspirieren",
-      "opt3": "Gestaltwandeln -- alles werden, was ich mir vorstelle"
+      "opt3": "Gestaltwandeln: alles werden, was ich mir vorstelle"
     },
     "q8": {
       "text": "Was ist deine Beziehung zur Einsamkeit?",
-      "opt0": "Ich sehne mich danach -- Alleinsein ist, wenn ich auftanke",
-      "opt1": "Ich mag Balance -- etwas allein, etwas sozial",
+      "opt0": "Ich sehne mich danach: Alleinsein ist, wenn ich auftanke",
+      "opt1": "Ich mag Balance: etwas allein, etwas sozial",
       "opt2": "Ich bevorzuge Gesellschaft, genieße aber stille Reflexion",
-      "opt3": "Menschen energetisieren mich -- je mehr, desto besser"
+      "opt3": "Menschen energetisieren mich: je mehr, desto besser"
     },
     "q9": {
       "text": "Ein Traum wiederholt sich immer wieder. Wovon handelt er?",
@@ -101,11 +101,10 @@
   },
   "result": {
     "kicker": "Deine Spielpalette",
-    "summary": "Deine Auswahl gab {top} die meisten Punkte; {runner} folgte.",
     "top": "Top-Palette",
     "runner": "Zweiter Platz",
     "formula": "Jede Antwort gibt der Hauptfarbe 3 und der Nebenfarbe 1 Punkt. Gleichstände folgen der Anzeige.",
-    "boundary": "Das Ergebnis beschreibt nur diese feste Spielzuordnung, nicht dich.",
+    "boundary": "Die Bedeutung der Farben ist eine spielerische Deutung, die aus den Antworten heraus geschrieben wurde. Hier wird weder eine Aura noch eine Persönlichkeit gelesen.",
     "next": "Wähle einen nächsten Schritt",
     "reflection": "Geführte Reflexion testen",
     "coffee": "MBTI-Stadt-Test",
@@ -121,5 +120,158 @@
     "title": "Was du mit deinen Farben machen kannst",
     "p1": "Zehn Szenen verteilen insgesamt 40 Punkte. Ein klarer Sieger heißt, dass du oft ähnliche Szenen gewählt hast; ein knapper zweiter Platz zeigt eine gemischte Auswahl. Am Ende siehst du beide Farben.",
     "p2": "Es gibt keine bessere Antwort, also folge dem ersten Gefühl. Nutze die Palette für den Handyhintergrund, ein Outfit oder eine Zimmerecke, oder lass jemanden mitspielen und vergleicht eure Szenen."
+  },
+  "reading": {
+    "map": "So verteilen sich deine 40 Punkte",
+    "mapNote": "Die Fläche jedes Bands entspricht den Punkten der Farbe. Die zehn kleinen Kreise zeigen deine Wahl der Reihe nach.",
+    "evidence": "Die Antworten hinter dieser Farbe",
+    "off": "Die Antwort, die aus der Reihe fiel",
+    "rare": "Eine Farbe, die du nie gewählt hast",
+    "today": "Diese Farben heute nutzen",
+    "mean": {
+      "ruby": "Steht für heiße Szenen wie Flammen, Gewitter und Vulkan und für Antworten, die nicht lange warten.",
+      "ocean": "Steht für Antworten, die bis auf den Grund gehen: tiefer Ozean, das Schloss untersuchen, echte Gespräche.",
+      "golden": "Steht für Antworten, die etwas Helles teilen: Humor, Sonnenuntergang, ein ganzes Orchester.",
+      "emerald": "Steht für Antworten, die ausruhen oder sich kümmern: die Blumenwiese, Trost, Heilung.",
+      "violet": "Steht für Antworten, die Unsichtbares erahnen: Nebel, fremde elektronische Klänge, Gedankenlesen.",
+      "crystal": "Steht für Antworten, die Unruhe ordnen: sanfter Regen, ruhige Analyse, Balance.",
+      "nebula": "Steht für Antworten, die Herzklopfen und Wandel suchen: Galaxien, Klavier, Gestaltwandeln.",
+      "obsidian": "Steht für Antworten, die einen eigenen Raum schützen: Zeit allein, die Kiste, die zu bleibt."
+    },
+    "balance": {
+      "clear": "Die erste Farbe liegt mindestens 4 Punkte vorn. In zehn Szenen bist du immer wieder zu einer ähnlichen Stimmung zurückgekehrt.",
+      "close": "Zwischen Platz eins und zwei liegen höchstens 3 Punkte. Eine einzige andere Wahl hätte sie tauschen können.",
+      "tie": "Zwei Farben haben genau gleich viele Punkte. Keine liegt vorn, darum stehen beide Namen da.",
+      "many": "Drei oder mehr Farben teilen sich den ersten Platz. Die Deutung nimmt die beiden, die in der Anzeige zuerst kommen."
+    },
+    "pair": {
+      "ruby_ocean": "Macht dich etwas neugierig, springst du hinein, und einmal drin, willst du bis auf den Grund.",
+      "ruby_golden": "Du hast Szenen gewählt, die auch die Leute neben dir mitreißen.",
+      "ruby_emerald": "Wo es riskant ist, gehst du voran, doch vor einem verletzten Menschen wirst du langsamer.",
+      "ruby_violet": "Vor dem Unbekannten machten deine Antworten einen Schritt nach vorn, nicht zurück.",
+      "ruby_crystal": "Die Lust, mit Feuer zu beginnen, und der Wunsch nach Ordnung wechselten sich ab.",
+      "ruby_nebula": "Herzklopfen war dir lieber als ein ruhiger Tag. Dieses Paar hält Langeweile am schlechtesten aus.",
+      "ruby_obsidian": "Es brennt stark, aber nicht vor allen. Was du willst und wo deine Grenze liegt, war beides deutlich.",
+      "ocean_golden": "Was du herausfindest, behältst du eher nicht für dich, sondern erzählst es leicht und fröhlich weiter.",
+      "ocean_emerald": "Bevor du tröstest, möchtest du wissen, was wirklich passiert ist.",
+      "ocean_violet": "Die sichtbare Erklärung reichte nicht, also bist du dem verborgenen Sinn darunter gefolgt.",
+      "ocean_crystal": "Viele deiner Antworten prüfen eins nach dem anderen. Verstehen kam vor Begeisterung.",
+      "ocean_nebula": "Neugier und bewegte Gefühle tauchten zusammen auf. Was du magst, schaust du dir lange an.",
+      "ocean_obsidian": "Du hast Szenen gewählt, die still und allein tiefer werden. Nicht alles, was du herausfindest, muss gesagt werden.",
+      "golden_emerald": "Zum Lachen bringen und zur Ruhe kommen lassen kamen beide vor. Du hast zuerst auf das Gesicht neben dir geschaut.",
+      "golden_violet": "Du hast helle Szenen zum Teilen ebenso gewählt wie fremde, die niemand kennt. Du willst vertraute Gesichter und auch das Unbekannte.",
+      "golden_crystal": "Du magst gute Gesellschaft, solange es für niemanden zu laut wird.",
+      "golden_nebula": "Du hast Momente gewählt, in denen die Stimmung am dichtesten ist. Was schön ist, genießt du in vollen Zügen.",
+      "golden_obsidian": "Unter Menschen strahlst du, aber ein Abend hinter geschlossener Tür muss bleiben.",
+      "emerald_violet": "Deine Antworten bemerken, was jemand nicht ausspricht, und kümmern sich leise darum.",
+      "emerald_crystal": "Vieles, was du gewählt hast, schafft einen Ort ohne Streit. Sich wohlzufühlen war wichtiger als zu gewinnen.",
+      "emerald_nebula": "Gefühle anderer springen hier schnell über. Zarte und bewegende Szenen kamen nebeneinander vor.",
+      "emerald_obsidian": "Du willst helfen, ohne die Grenze des anderen zu übertreten. Nähe und Abstand bekamen beide Platz.",
+      "violet_crystal": "Du magst verschwommene, rätselhafte Szenen und bleibst darin ruhig.",
+      "violet_nebula": "Die Fantasie zog dich stärker an als die Wirklichkeit. Was es noch nicht gibt, reizte mehr als das, was schon da ist.",
+      "violet_obsidian": "Du magst Rätsel, ohne sie lösen zu müssen. Das Offene daran hatte seinen Reiz.",
+      "crystal_nebula": "Aufwühlende und stille Szenen wechselten sich ab. Nach dem Hoch hast du Zeit gesucht, um dich zu setzen.",
+      "crystal_obsidian": "Deine Antworten waren ruhig und ohne Überflüssiges. Statt dich einzumischen, schaust du aus einem Schritt Abstand zu.",
+      "nebula_obsidian": "Innen viel Herzklopfen, außen wenig Worte. Gefühl und Geheimnis standen nebeneinander."
+    },
+    "answer": {
+      "q1": {
+        "opt0": "Selbst im Dunkeln fiel dir zuerst auf, was sich bewegt. Du hast lebendige Wärme gesucht, kein stilles Bild.",
+        "opt1": "Du hast an eine Weite ohne Ende gedacht. In dem Moment war das Tiefe angenehmer als das Flache.",
+        "opt2": "Du hast Boden mit Sonne und Blumen gewählt. Vielleicht brauchtest du eher einen Platz zum Ausruhen als eine Reise.",
+        "opt3": "Augen zu, und du warst sehr weit weg. Das Unerreichbare war aufregender als eine vertraute Aussicht."
+      },
+      "q2": {
+        "opt0": "Der Schmerz kam bei dir an, bevor es eine Lösung gab. Du würdest zuerst einfach dableiben.",
+        "opt1": "Statt mitzuweinen, hast du geschaut, was gebraucht wird. Ruhige Hilfe ist für dich auch eine Form von Wärme.",
+        "opt2": "Du konntest die schwere Luft nicht so lassen. Du wolltest eine kleine Lücke zum Lachen öffnen.",
+        "opt3": "Du bist nicht gleich näher gegangen. Auch wer weint, braucht vielleicht Platz für sich."
+      },
+      "q3": {
+        "opt0": "Dir war der Tag lieber, an dem der Himmel bebt, als der klare. Manchmal macht etwas Lautes den Kopf frei.",
+        "opt1": "Du hast Regen gewählt, den man von drinnen hört. Während es draußen nass wird, setzen sich deine Gedanken.",
+        "opt2": "Du hast die wärmsten Minuten am Ende des Tages gewählt. Zu so einem Himmel ruft man jemanden dazu.",
+        "opt3": "Nicht alles vor dir sehen zu können, war in Ordnung. Raum für Fantasie war dir lieber als eine scharfe Antwort."
+      },
+      "q4": {
+        "opt0": "Du hast die große Bühne statt des kleinen Zimmers genommen. Deine Geschichte soll bei vielen nachklingen.",
+        "opt1": "Du hast ein Gefühl gewählt, das Ton für Ton bleibt, keinen prunkvollen Klang. Was dich bewegt hat, gehst du oft noch einmal durch.",
+        "opt2": "Näher an Wind und Wasser als an einem geschriebenen Lied. Du dachtest an ein Leben, bei dem man im Zuhören ausruht.",
+        "opt3": "Du hast einen Klang gewählt, der noch keinen Namen hat. Du wolltest keinem Lied ähneln, das alle kennen."
+      },
+      "q5": {
+        "opt0": "Schon die Suche nach dem Schlüssel war dir zu lang. Nichtwissen stört dich mehr als eine böse Überraschung.",
+        "opt1": "Das Schloss hat dich vor der Kiste interessiert. Fertig ist es erst, wenn du weißt, wie es aufging.",
+        "opt2": "Du hast gefühlt, bevor du nachgesehen hast. Auch eine Ahnung ohne Erklärung zählte als Hinweis.",
+        "opt3": "Du hättest sie öffnen können und hast es gelassen. Für dich muss man nicht alles wissen."
+      },
+      "q6": {
+        "opt0": "Der immer gleiche Tag machte müder als harte Arbeit. Du brauchst etwas Neues, auf das du dich freust.",
+        "opt1": "Viele Worte ohne Inhalt strengen dich an. Lieber ein kurzes Gespräch, aber ein echtes.",
+        "opt2": "Schwer war die gereizte Stimmung selbst, egal wer recht hatte. Richtig denken kannst du, wenn es still ist.",
+        "opt3": "Dich zu verstecken kostete mehr, als dich anzupassen. Hier gibt es eine Grenze, die du nicht aufgeben willst."
+      },
+      "q7": {
+        "opt0": "Du hast die Kraft nicht für dich genutzt, sondern für Menschen mit Schmerzen. Dass es jemandem besser geht, ist dein Lohn.",
+        "opt1": "Dich reizte der Abstand zwischen Gesagtem und Gemeintem. Kennst du das Verborgene, bist du weniger unruhig.",
+        "opt2": "Allein stark zu sein reichte nicht, du wolltest auch andere aufrichten. Vorn zu stehen stört dich nicht.",
+        "opt3": "Du wolltest nicht auf eine Gestalt festgelegt sein. Ein anderes Ich als das von heute hätte dich gereizt."
+      },
+      "q8": {
+        "opt0": "Es liegt nicht an den Menschen: Allein füllst du dich wieder auf. Ein Abend ohne Verabredung muss sein.",
+        "opt1": "Du bist zu keiner Seite gekippt. Wie viel Gesellschaft und wie viel Alleinsein, bestimmst du selbst.",
+        "opt2": "Das erinnert an zwei Menschen, die still im selben Zimmer sitzen. Reden muss nicht sein, solange jemand da ist.",
+        "opt3": "Trubel gab dir Kraft. Passiert etwas Gutes, willst du es sofort jemandem erzählen."
+      },
+      "q9": {
+        "opt0": "Du wolltest von oben sehen, was du sonst vom Boden siehst. Bei einer neuen Aussicht war die Neugier größer als die Angst.",
+        "opt1": "Du bist hinabgetaucht, wo andere auftauchen. Du hast darauf vertraut, dass es in der Tiefe etwas zu sehen gibt.",
+        "opt2": "Du hast nachts getanzt, ohne Zuschauer. Ein schöner Moment war dir lieber als ein nützlicher.",
+        "opt3": "Du bist bis an den heißen Rand gegangen und geblieben. Was Angst macht, scheint dir Kraft zu geben."
+      },
+      "q10": {
+        "opt0": "Zuhause ist für dich eher das, was dich entflammt, als das, was bequem ist. Es ist dort, wo das ist, was du liebst.",
+        "opt1": "Was man lange lernt und sammelt, gab dir Halt. Wenn du etwas verstehst, wirst du ruhig.",
+        "opt2": "Du hast als Zuhause gewählt, dass alles ohne Reibung zusammenpasst. Niemand muss herausstechen.",
+        "opt3": "Ein Ort, der nicht ganz bekannt ist, war dir angenehmer. Du ruhst besser mit einer Ecke, die nur du kennst."
+      }
+    },
+    "offNone": "Alle zehn Szenen gaben deiner ersten oder zweiten Farbe mindestens 1 Punkt. Keine Antwort wich weit ab.",
+    "rareText": {
+      "ruby": "Rubinrot. An Flammen, Gewitter und Vulkan bist du vorbeigegangen. Mit voller Kraft voran reizte dich heute wohl nicht.",
+      "ocean": "Ozeanblau. Weder den tiefen Ozean noch das Schloss hast du gewählt. Vielleicht war es ein Tag, um die Dinge nur zu streifen.",
+      "golden": "Goldgelb. An Humor, Sonnenuntergang und Trubel bist du vorbeigegangen. Helle Szenen mit vielen Leuten kamen diesmal später.",
+      "emerald": "Smaragdgrün. An der Blumenwiese und der heilenden Hand bist du vorbeigegangen. Etwas anderes kam vor dem Kümmern.",
+      "violet": "Violettlila. Weder Nebel noch Gedankenlesen hast du gewählt. Eine klare Szene war dir wohl lieber als eine zum Erahnen.",
+      "crystal": "Kristallweiß. An Regen, Balance und Harmonie bist du vorbeigegangen. Antworten, die zu einer Seite neigen, gefielen dir besser.",
+      "nebula": "Nebelrosa. An Galaxien, Klavier und Rosengarten bist du vorbeigegangen. Du hast aus anderen Gründen gewählt als wegen Herzklopfen.",
+      "obsidian": "Obsidianschwarz. Weder Zeit allein noch die geschlossene Kiste hast du gewählt. Die meisten Antworten ließen die Dinge offen.",
+      "none": "Keine. Alle acht Farben kamen mindestens einmal vor. Du bist umhergezogen, statt in einer Stimmung zu bleiben."
+    },
+    "use": {
+      "ruby": "Nimm eine aufgeschobene Sache, schreib nur den ersten Schritt in Rot auf und mach ihn gleich.",
+      "ocean": "Leg etwas Blaues neben dich und lies 20 Minuten über etwas nach, das dich zuletzt neugierig gemacht hat.",
+      "golden": "Such ein Foto mit Gelb aus und schick es mit einem Gruß an die Person, die dir einfällt.",
+      "emerald": "Mach einen kleinen Umweg durchs Grüne oder gieß eine Pflanze und ruh dich fünf Minuten aus.",
+      "violet": "Schalte einen violetten Bildschirm oder ein violettes Licht ein und hör ein unbekanntes Lied bis zum Ende.",
+      "crystal": "Räum ein Stück Tisch frei, bis nur ein weißer Teller oder ein weißes Blatt übrig ist.",
+      "nebula": "Mach dein Outfit heute mit einem kleinen rosa Teil anders als sonst.",
+      "obsidian": "Stell einen schwarzen Hintergrund ein und schalte die Mitteilungen für eine Stunde aus."
+    },
+    "accent": {
+      "ruby": "Zum Schluss etwas Rot: Schick die eine Antwort ab, bei der du zögerst.",
+      "ocean": "Zum Schluss etwas Blau: Schreib in einer Zeile auf, was du gerade gelernt hast.",
+      "golden": "Zum Schluss etwas Gelb: Erzähl jemandem eine lustige Sache von heute.",
+      "emerald": "Zum Schluss etwas Grün: Koch zwei Tassen Tee und gib eine weiter.",
+      "violet": "Zum Schluss etwas Violett: Notier den seltsamen Einfall, der auftaucht, und lösch ihn nicht.",
+      "crystal": "Zum Schluss etwas Weiß: Streich eine erledigte Sache von der Liste.",
+      "nebula": "Zum Schluss etwas Rosa: Beende den Tag mit einem Lied, das du liebst.",
+      "obsidian": "Zum Schluss etwas Schwarz: Leg eine Sache fest, die du heute nicht tust."
+    }
+  },
+  "image": {
+    "save": "Farbbild speichern",
+    "saved": "Bild gespeichert.",
+    "failed": "Das Bild konnte nicht gespeichert werden. Ein Screenshot geht auch."
   }
 }

@@ -30,25 +30,25 @@
       "opt0": "I feel their pain deeply and want to comfort them",
       "opt1": "I analyze the situation to offer practical help",
       "opt2": "I try to brighten their mood with warmth and humor",
-      "opt3": "I respect their space but silently send good energy"
+      "opt3": "I keep my distance and quietly give them room"
     },
     "q3": {
-      "text": "What kind of weather speaks to your soul?",
-      "opt0": "A thunderstorm -- raw, powerful, electric",
-      "opt1": "Gentle rain on a window -- calming and introspective",
+      "text": "What kind of weather draws you in the most?",
+      "opt0": "A thunderstorm: raw, powerful, electric",
+      "opt1": "Gentle rain on a window: calming and introspective",
       "opt2": "Golden sunset painting the sky in warm hues",
-      "opt3": "Misty morning fog -- mysterious and serene"
+      "opt3": "Misty morning fog: mysterious and serene"
     },
     "q4": {
       "text": "If your life were a piece of music, what would it sound like?",
-      "opt0": "An epic orchestral symphony -- grand and passionate",
-      "opt1": "A haunting piano melody -- deep and emotional",
-      "opt2": "Nature sounds mixed with soft chimes -- peaceful",
-      "opt3": "Electronic ambient music -- futuristic and unique"
+      "opt0": "An epic orchestral symphony: grand and passionate",
+      "opt1": "A haunting piano melody: deep and emotional",
+      "opt2": "Nature sounds mixed with soft chimes: peaceful",
+      "opt3": "Electronic ambient music: futuristic and unique"
     },
     "q5": {
       "text": "You find an ancient locked box. What do you do?",
-      "opt0": "Break it open immediately -- I need to know",
+      "opt0": "Break it open immediately: I need to know",
       "opt1": "Study the lock, find the key methodically",
       "opt2": "Hold it close and try to feel what is inside",
       "opt3": "Leave it. Some secrets are meant to stay hidden"
@@ -65,14 +65,14 @@
       "opt0": "Healing others with a touch",
       "opt1": "Reading minds and seeing truth",
       "opt2": "Inspiring others with unshakable confidence",
-      "opt3": "Shapeshifting -- becoming anything I imagine"
+      "opt3": "Shapeshifting: becoming anything I imagine"
     },
     "q8": {
       "text": "What is your relationship with solitude?",
-      "opt0": "I crave it -- alone time is when I recharge",
-      "opt1": "I like balance -- some alone, some social",
+      "opt0": "I crave it: alone time is when I recharge",
+      "opt1": "I like balance: some alone, some social",
       "opt2": "I prefer company but enjoy quiet reflection",
-      "opt3": "I am energized by people -- the more the better"
+      "opt3": "I am energized by people: the more the better"
     },
     "q9": {
       "text": "A dream keeps repeating. What is it about?",
@@ -101,11 +101,10 @@
   },
   "result": {
     "kicker": "Your game palette",
-    "summary": "Your choices gave the most points to {top}; {runner} came next.",
     "top": "Top palette",
     "runner": "Runner-up",
     "formula": "Each answer adds 3 points to its primary color and 1 to its secondary color. Ties use the displayed order.",
-    "boundary": "The result describes only this fixed game mapping, not you.",
+    "boundary": "The color meanings are playful notes the maker wrote from the answer choices. Nothing here reads an aura or a personality.",
     "next": "Choose one next step",
     "reflection": "Try a guided reflection",
     "coffee": "MBTI City Test",
@@ -121,5 +120,158 @@
     "title": "What to do with your colors",
     "p1": "Ten scenes hand out 40 points in total, so a clear winner means you kept returning to similar scenes, while a close runner-up means your picks were mixed. Both colors are shown at the end.",
     "p2": "Go with your first reaction; there is no better answer. You can use the palette for a phone background, an outfit or a room corner, or ask a friend to play and compare which scenes you each chose."
+  },
+  "reading": {
+    "map": "How your 40 points split",
+    "mapNote": "Each band's area matches the points that color received. The ten small circles show your picks in order.",
+    "evidence": "The answers behind this color",
+    "off": "The answer that broke the pattern",
+    "rare": "A color you never picked",
+    "today": "Using these colors today",
+    "mean": {
+      "ruby": "Given to hot scenes such as flames, storms and volcanoes, and to answers that move without waiting.",
+      "ocean": "Given to answers that go all the way down to find out: deep sea, studying the lock, real conversation.",
+      "golden": "Given to answers that share something bright with others: a joke, a sunset, a full orchestra.",
+      "emerald": "Given to answers that rest or look after someone: the wildflower meadow, comforting, healing.",
+      "violet": "Given to answers that guess at what can't be seen: fog, unfamiliar electronic sound, reading minds.",
+      "crystal": "Given to answers that settle a mess: quiet rain, calm analysis, balance.",
+      "nebula": "Given to answers that chase a flutter or a new shape: galaxies, piano, shapeshifting.",
+      "obsidian": "Given to answers that guard a private space: time alone, the box left closed."
+    },
+    "balance": {
+      "clear": "The first color leads by 4 points or more. Across ten scenes you kept coming back to a similar mood.",
+      "close": "First and second are within 3 points. One different pick could have swapped them.",
+      "tie": "Two colors have exactly the same score. Neither came first, so both names are shown.",
+      "many": "Three or more colors share first place. The notes below use the first two in the displayed order."
+    },
+    "pair": {
+      "ruby_ocean": "When something made you curious you jumped in, and once in, you wanted to reach the bottom of it.",
+      "ruby_golden": "You went for scenes that fire up the people around you, not only yourself.",
+      "ruby_emerald": "You step up first where it's risky, yet slow down in front of someone who is hurting.",
+      "ruby_violet": "Faced with something unknown, your answers took a step closer instead of back.",
+      "ruby_crystal": "The wish to start with a blaze and the wish to put things in order took turns.",
+      "ruby_nebula": "You chose a racing heart over an even day. Of all the pairs, this one has the least patience for boredom.",
+      "ruby_obsidian": "It burns strongly, but not in front of everyone. What you want and where your line is were both clear.",
+      "ocean_golden": "Rather than keep what you dug up to yourself, you lean toward telling it in a light, bright way.",
+      "ocean_emerald": "Before comforting anyone, you want to know what really happened.",
+      "ocean_violet": "The visible explanation wasn't enough, so your picks followed the hidden meaning underneath.",
+      "ocean_crystal": "Many of your answers checked one thing at a time. Understanding came before excitement.",
+      "ocean_nebula": "Curiosity and stirred feelings showed up together. Once you like something, you look at it for a long time.",
+      "ocean_obsidian": "You picked scenes that deepen quietly and alone. What you find out doesn't all have to be said.",
+      "golden_emerald": "Making people laugh and letting them rest both appeared. You looked at the face next to you first.",
+      "golden_violet": "You chose both bright scenes to share and strange ones nobody knows. You want the familiar faces and the unknown too.",
+      "golden_crystal": "You like good company, as long as it never gets too loud for anyone.",
+      "golden_nebula": "You went for moments when the mood is at its fullest. When something is good, you enjoy it out loud.",
+      "golden_obsidian": "You shine among people, then make sure there's an evening with the door closed.",
+      "emerald_violet": "Your answers notice what someone hasn't said and look after it without a fuss.",
+      "emerald_crystal": "Many of your picks make a place where nobody has to fight. Being at ease mattered more than winning.",
+      "emerald_nebula": "Other people's feelings reach you quickly here. Tender scenes and moving ones came up side by side.",
+      "emerald_obsidian": "You want to help, but you don't cross the other person's line. Closeness and distance both got a place.",
+      "violet_crystal": "You like blurry, unknowable scenes, and you stay calm inside them.",
+      "violet_nebula": "Your picks tilted toward imagination over reality. What doesn’t exist yet pulled harder than what is already here.",
+      "violet_obsidian": "You enjoy a riddle without needing to solve it. Leaving it unknown was part of the charm.",
+      "crystal_nebula": "Scenes that shake you and scenes that hush took turns. After a high, you looked for time to settle.",
+      "crystal_obsidian": "Your answers were quiet, with nothing extra. You watch from one step away before joining in.",
+      "nebula_obsidian": "A big flutter inside, very little said out loud. Feeling and secrecy appeared side by side."
+    },
+    "answer": {
+      "q1": {
+        "opt0": "Even in the dark, you noticed the thing that moves. You looked for live heat over a still picture.",
+        "opt1": "You pictured a width with no end in sight. In that moment deep water felt easier than the shallows.",
+        "opt2": "You chose ground with sun and flowers. You may have wanted a place to rest now more than a journey.",
+        "opt3": "You closed your eyes and went very far away. Somewhere out of reach was more exciting than a familiar view."
+      },
+      "q2": {
+        "opt0": "Their pain reached you before any solution did. You'd start by simply staying beside them.",
+        "opt1": "You looked for what was needed before sharing the tears. To you, calm help is a kind of warmth too.",
+        "opt2": "You couldn't leave the heavy air as it was. You wanted to open one small gap for a laugh.",
+        "opt3": "You didn't move closer right away. You felt that a crying person may also need room."
+      },
+      "q3": {
+        "opt0": "You chose the day the sky shakes over the clear one. Sometimes something loud clears the head.",
+        "opt1": "You chose rain heard from inside. While it's wet out there, your thoughts get to settle.",
+        "opt2": "You picked the warmest few minutes at the end of a day. It's the kind of sky you'd call someone over to see.",
+        "opt3": "Not seeing everything ahead was fine. You preferred room to imagine over a sharp answer."
+      },
+      "q4": {
+        "opt0": "You took the big stage over the small room. You'd like your story to ring out for many people.",
+        "opt1": "You chose feeling that lingers note by note over a showy sound. You go back over moments that moved you.",
+        "opt2": "Closer to wind and water than to a written tune. You imagined a life that lets you rest as you listen.",
+        "opt3": "You picked a sound that has no name yet. You didn't want to resemble a song everybody knows."
+      },
+      "q5": {
+        "opt0": "Even looking for the key felt like wasted time. Not knowing bothers you more than a bad surprise.",
+        "opt1": "The lock interested you before the box did. It only feels finished when you know how it opened.",
+        "opt2": "You guessed by feel before you looked. A hunch you can't explain counted as a clue.",
+        "opt3": "You could have opened it and didn't. You don't believe everything has to be known."
+      },
+      "q6": {
+        "opt0": "The same day over and over tired you more than hard work would. You need something new to look forward to.",
+        "opt1": "Plenty of words with nothing inside wore you out. You'd take a short talk if it were a real one.",
+        "opt2": "The sharp mood itself was hard, whoever was right. You think properly once it's quiet.",
+        "opt3": "Hiding yourself cost more than getting along did. There's a line here you don't want to give up."
+      },
+      "q7": {
+        "opt0": "You spent the power on someone who hurts, not on yourself. Seeing a person recover is your reward.",
+        "opt1": "You were curious about the gap between what's said and what's meant. Knowing the hidden part makes you less uneasy.",
+        "opt2": "Getting strong alone wasn't enough; you wanted to pull others up too. You don't mind standing in front.",
+        "opt3": "You didn't want to be fixed in one shape. You'd like to try on a self that isn't today's."
+      },
+      "q8": {
+        "opt0": "It isn't dislike of people; you fill up again when you're alone. An evening with no plans is a must.",
+        "opt1": "You didn't tip to either side. You set your own mix of days together and days alone.",
+        "opt2": "This brings to mind two people being quiet in one room. No need to talk, as long as someone's there.",
+        "opt3": "A crowd gave you strength. When something good happens you want to tell someone right away."
+      },
+      "q9": {
+        "opt0": "You wanted to look down on what you usually see from the ground. Curiosity beat fear over a view you'd never seen.",
+        "opt1": "You went down where others would float up. You trusted there was something to see in the deep part.",
+        "opt2": "You danced at night with nobody watching. You picked a beautiful moment over a useful one.",
+        "opt3": "You walked to the hot edge and stayed. Something frightening seems to give you strength."
+      },
+      "q10": {
+        "opt0": "You chose home as the place that heats you up over the place that's comfy. It's wherever the thing you love is.",
+        "opt1": "What you've learned and built up over time felt steady. Once you understand, you can relax.",
+        "opt2": "You chose home as things fitting together without a clash. Nobody has to stand out.",
+        "opt3": "A place that isn't fully known felt easier. You rest better with a corner only you know about."
+      }
+    },
+    "offNone": "All ten scenes gave at least 1 point to your first or second color. No answer strayed far.",
+    "rareText": {
+      "ruby": "Ruby Red. You passed every hot scene: the flames, the storm, the volcano. Pushing hard may not have appealed today.",
+      "ocean": "Ocean Blue. You took neither the deep sea nor the lock to study. It may have been a day for passing lightly over things.",
+      "golden": "Golden Yellow. You passed the joke, the sunset and the big crowd. Bright scenes with many people fell behind this time.",
+      "emerald": "Emerald Green. You passed the wildflower meadow and the healing touch. Something else came before looking after someone.",
+      "violet": "Violet Purple. You took neither the fog nor the mind reading. A plain scene may have felt better than one you have to guess at.",
+      "crystal": "Crystal White. You passed quiet rain, balance and harmony. You liked answers that lean one way more than answers that even things out.",
+      "nebula": "Nebula Pink. You passed the galaxies, the piano and the rose garden. You chose your scenes for reasons other than a flutter.",
+      "obsidian": "Obsidian Black. You took neither time alone nor the closed box. Most of your answers left things open.",
+      "none": "None. All eight colors came up at least once. You moved around instead of staying in one mood."
+    },
+    "use": {
+      "ruby": "Pick one thing you've put off, write only its first step in red, and do that step now.",
+      "ocean": "Keep something blue beside you and spend just 20 minutes looking up a thing you've been wondering about.",
+      "golden": "Choose a photo with yellow in it and send it to someone on your mind, with a quick hello.",
+      "emerald": "Take the slightly longer way past something green, or water a plant and rest for five minutes.",
+      "violet": "Put on a violet screen or light and listen to one song you've never heard, right to the end.",
+      "crystal": "Clear one section of your desk until only a white plate or sheet of paper is left.",
+      "nebula": "Use one small pink item to make today's outfit different from usual.",
+      "obsidian": "Set a black background and switch off notifications for one hour."
+    },
+    "accent": {
+      "ruby": "Finish with a touch of red: send the one reply you've been hesitating over.",
+      "ocean": "Finish with a touch of blue: write down one line about something you just learned.",
+      "golden": "Finish with a touch of yellow: tell somebody one funny thing from today.",
+      "emerald": "Finish with a touch of green: make two cups of tea and hand one over.",
+      "violet": "Finish with a touch of violet: write down the odd idea that pops up, and don't erase it.",
+      "crystal": "Finish with a touch of white: cross one finished thing off your list.",
+      "nebula": "Finish with a touch of pink: close the day with one song you love.",
+      "obsidian": "Finish with a touch of black: decide on one thing you won't do today."
+    }
+  },
+  "image": {
+    "save": "Save color picture",
+    "saved": "Picture saved.",
+    "failed": "The picture could not be saved. A screenshot works too."
   }
 }

@@ -30,25 +30,25 @@
       "opt0": "Aku merasakan sakitnya dan ingin menghiburnya",
       "opt1": "Aku menganalisis situasi untuk menawarkan bantuan praktis",
       "opt2": "Aku mencoba mencerahkan suasana hatinya dengan kehangatan dan humor",
-      "opt3": "Aku menghormati ruangnya tapi diam-diam mengirimkan energi positif"
+      "opt3": "Aku tidak mendekat dan diam-diam memberinya ruang"
     },
     "q3": {
-      "text": "Cuaca seperti apa yang berbicara kepada jiwamu?",
-      "opt0": "Badai petir -- mentah, penuh kekuatan, elektrik",
-      "opt1": "Hujan lembut di jendela -- menenangkan dan introspektif",
+      "text": "Cuaca seperti apa yang paling menarik bagimu?",
+      "opt0": "Badai petir: mentah, penuh kekuatan, elektrik",
+      "opt1": "Hujan lembut di jendela: menenangkan dan introspektif",
       "opt2": "Matahari terbenam keemasan melukis langit dengan warna hangat",
-      "opt3": "Kabut pagi yang samar -- misterius dan damai"
+      "opt3": "Kabut pagi yang samar: misterius dan damai"
     },
     "q4": {
       "text": "Jika hidupmu adalah sebuah lagu, seperti apa bunyinya?",
-      "opt0": "Simfoni orkestra epik -- megah dan penuh gairah",
-      "opt1": "Melodi piano yang menghantui -- dalam dan emosional",
-      "opt2": "Suara alam berpadu lonceng lembut -- tenteram",
-      "opt3": "Musik elektronik ambient -- futuristik dan unik"
+      "opt0": "Simfoni orkestra epik: megah dan penuh gairah",
+      "opt1": "Melodi piano yang menghantui: dalam dan emosional",
+      "opt2": "Suara alam berpadu lonceng lembut: tenteram",
+      "opt3": "Musik elektronik ambient: futuristik dan unik"
     },
     "q5": {
       "text": "Kamu menemukan kotak kuno yang terkunci. Apa yang kamu lakukan?",
-      "opt0": "Buka paksa sekarang juga -- aku harus tahu isinya",
+      "opt0": "Buka paksa sekarang juga: aku harus tahu isinya",
       "opt1": "Pelajari kuncinya, cari cara membukanya secara metodis",
       "opt2": "Peluk erat dan coba rasakan apa yang ada di dalamnya",
       "opt3": "Biarkan saja. Beberapa rahasia memang seharusnya tersembunyi"
@@ -65,14 +65,14 @@
       "opt0": "Menyembuhkan orang lain dengan sentuhan",
       "opt1": "Membaca pikiran dan melihat kebenaran",
       "opt2": "Menginspirasi orang lain dengan kepercayaan diri yang tak tergoyahkan",
-      "opt3": "Berubah wujud -- menjadi apa pun yang kubayangkan"
+      "opt3": "Berubah wujud: menjadi apa pun yang kubayangkan"
     },
     "q8": {
       "text": "Bagaimana hubunganmu dengan kesendirian?",
-      "opt0": "Aku membutuhkannya -- waktu sendiri adalah saat aku mengisi ulang energi",
-      "opt1": "Aku suka keseimbangan -- kadang sendiri, kadang bersosialisasi",
+      "opt0": "Aku membutuhkannya: waktu sendiri adalah saat aku mengisi ulang energi",
+      "opt1": "Aku suka keseimbangan: kadang sendiri, kadang bersosialisasi",
       "opt2": "Aku lebih suka ditemani tapi menikmati refleksi tenang",
-      "opt3": "Aku bersemangat di keramaian -- semakin banyak orang, semakin baik"
+      "opt3": "Aku bersemangat di keramaian: semakin banyak orang, semakin baik"
     },
     "q9": {
       "text": "Sebuah mimpi terus berulang. Tentang apa mimpi itu?",
@@ -101,11 +101,10 @@
   },
   "result": {
     "kicker": "Palet permainanmu",
-    "summary": "Pilihanmu memberi poin terbanyak ke {top}; {runner} berikutnya.",
     "top": "Palet teratas",
     "runner": "Peringkat kedua",
     "formula": "Setiap jawaban memberi 3 poin ke warna utama dan 1 ke warna sekunder. Seri mengikuti urutan tampilan.",
-    "boundary": "Hasil hanya menjelaskan pemetaan permainan tetap, bukan dirimu.",
+    "boundary": "Arti warna adalah tafsiran main-main yang ditulis pembuatnya dari pilihan jawaban. Tidak ada aura atau kepribadian yang dibaca di sini.",
     "next": "Pilih langkah berikut",
     "reflection": "Coba refleksi terpandu",
     "coffee": "Tes Kota MBTI",
@@ -121,5 +120,158 @@
     "title": "Apa yang bisa dilakukan dengan warna Anda",
     "p1": "Sepuluh adegan membagi total 40 poin. Pemenang yang jelas berarti Anda terus memilih adegan serupa, sedangkan posisi kedua yang dekat berarti pilihan Anda beragam. Kedua warna tampil di akhir.",
     "p2": "Tidak ada jawaban yang lebih baik, jadi ikuti reaksi pertama. Pakai paletnya untuk latar ponsel, pakaian, atau sudut kamar, atau ajak teman bermain lalu bandingkan adegan yang dipilih."
+  },
+  "reading": {
+    "map": "Pembagian 40 poinmu",
+    "mapNote": "Luas tiap pita sesuai dengan poin warna itu. Sepuluh lingkaran kecil di tepi mengikuti urutan pilihanmu.",
+    "evidence": "Jawaban yang membentuk warna ini",
+    "off": "Jawaban yang paling berbeda",
+    "rare": "Warna yang tak pernah kamu pilih",
+    "today": "Memakai warna ini hari ini",
+    "mean": {
+      "ruby": "Diberikan pada adegan panas seperti api, badai, dan gunung berapi, serta jawaban yang bergerak tanpa menunggu.",
+      "ocean": "Diberikan pada jawaban yang menyelam sampai dasar: laut dalam, mempelajari kunci, obrolan sungguhan.",
+      "golden": "Diberikan pada jawaban yang membagi hal cerah: humor, matahari terbenam, orkestra penuh.",
+      "emerald": "Diberikan pada jawaban yang memberi istirahat atau merawat: padang bunga, menghibur, menyembuhkan.",
+      "violet": "Diberikan pada jawaban yang menebak hal tak terlihat: kabut, bunyi elektronik asing, membaca pikiran.",
+      "crystal": "Diberikan pada jawaban yang merapikan kekacauan: hujan lembut, analisis tenang, keseimbangan.",
+      "nebula": "Diberikan pada jawaban yang mengejar debar dan perubahan: galaksi, piano, berubah wujud.",
+      "obsidian": "Diberikan pada jawaban yang menjaga ruang pribadi: waktu sendiri, kotak yang dibiarkan tertutup."
+    },
+    "balance": {
+      "clear": "Warna pertama unggul 4 poin atau lebih. Dalam sepuluh adegan, kamu terus kembali ke suasana yang mirip.",
+      "close": "Warna pertama dan kedua berselisih paling banyak 3 poin. Satu pilihan berbeda saja bisa menukar urutannya.",
+      "tie": "Dua warna punya poin yang sama persis. Tidak ada yang lebih dulu, jadi kedua namanya ditulis.",
+      "many": "Tiga warna atau lebih berbagi tempat pertama. Tafsiran di bawah memakai dua yang lebih awal dalam urutan tampilan."
+    },
+    "pair": {
+      "ruby_ocean": "Kalau penasaran, kamu langsung terjun, dan setelah terjun ingin sampai ke dasarnya.",
+      "ruby_golden": "Kamu memilih adegan yang ikut membakar semangat orang di sekitarmu, bukan cuma dirimu.",
+      "ruby_emerald": "Di tempat berisiko kamu maju duluan, tapi di depan orang yang terluka kamu melambat.",
+      "ruby_violet": "Di hadapan hal yang tak dikenal, jawabanmu maju selangkah, bukan mundur.",
+      "ruby_crystal": "Keinginan memulai dengan api dan keinginan merapikan semuanya muncul bergantian.",
+      "ruby_nebula": "Kamu memilih jantung berdebar daripada hari yang datar. Pasangan warna ini paling tidak tahan bosan.",
+      "ruby_obsidian": "Apinya besar, tapi tidak diperlihatkan ke sembarang orang. Keinginan dan batasmu sama-sama jelas.",
+      "ocean_golden": "Apa yang kamu gali cenderung kamu ceritakan dengan ringan dan ceria, bukan disimpan sendiri.",
+      "ocean_emerald": "Sebelum menghibur, kamu ingin tahu betul apa yang terjadi.",
+      "ocean_violet": "Penjelasan di permukaan belum cukup, jadi kamu mengikuti makna yang tersembunyi di bawahnya.",
+      "ocean_crystal": "Banyak jawabanmu memeriksa satu per satu. Paham dulu, baru bersemangat.",
+      "ocean_nebula": "Rasa ingin tahu dan perasaan yang tergugah muncul bersama. Kalau sudah suka, kamu menatapnya lama.",
+      "ocean_obsidian": "Kamu memilih adegan yang makin dalam saat sunyi dan sendiri. Tak semua temuan perlu diceritakan.",
+      "golden_emerald": "Membuat orang tertawa dan memberi mereka istirahat sama-sama muncul. Yang pertama kamu lihat adalah wajah di sebelahmu.",
+      "golden_violet": "Kamu memilih adegan cerah untuk dibagi sekaligus adegan asing yang tak dikenal siapa pun. Wajah yang akrab dan hal yang belum diketahui sama-sama kamu inginkan.",
+      "golden_crystal": "Kamu suka kebersamaan yang menyenangkan, asal tidak terlalu bising bagi siapa pun.",
+      "golden_nebula": "Kamu memilih saat suasana sedang penuh. Kalau ada momen bagus, kamu menikmatinya habis-habisan.",
+      "golden_obsidian": "Di tengah orang kamu bersinar, tapi waktu sendiri di balik pintu tertutup selalu kamu sisakan.",
+      "emerald_violet": "Jawabanmu menangkap hal yang tidak diucapkan orang, lalu merawatnya tanpa ribut.",
+      "emerald_crystal": "Banyak pilihanmu menciptakan tempat yang tidak butuh pertengkaran. Merasa nyaman lebih penting daripada menang.",
+      "emerald_nebula": "Perasaan orang lain cepat menular di sini. Adegan lembut dan adegan mengharukan muncul berdampingan.",
+      "emerald_obsidian": "Kamu ingin menolong tanpa melewati batas orang lain. Kedekatan dan jarak sama-sama mendapat tempat.",
+      "violet_crystal": "Kamu suka adegan samar yang sulit ditebak, dan tetap tenang di dalamnya.",
+      "violet_nebula": "Kamu lebih condong ke khayalan daripada kenyataan. Yang belum ada lebih menarik daripada yang sudah di depan mata.",
+      "violet_obsidian": "Kamu suka teka-teki tanpa merasa harus memecahkannya. Dibiarkan tak terjawab pun ada pesonanya.",
+      "crystal_nebula": "Adegan yang mengguncang dan adegan yang hening muncul bergantian. Setelah meluap, kamu mencari waktu untuk tenang.",
+      "crystal_obsidian": "Jawabanmu tenang dan tidak berlebihan. Alih-alih ikut campur, kamu mengamati dari jarak selangkah.",
+      "nebula_obsidian": "Di dalam berdebar kencang, di luar sedikit bicara. Perasaan dan rahasia muncul berdampingan."
+    },
+    "answer": {
+      "q1": {
+        "opt0": "Dalam gelap pun kamu lebih dulu melihat yang bergerak. Kamu mencari hangat yang hidup, bukan gambar yang diam.",
+        "opt1": "Kamu membayangkan luas tanpa ujung. Saat itu, tempat dalam terasa lebih nyaman daripada tepian.",
+        "opt2": "Kamu memilih tanah dengan matahari dan bunga. Mungkin kamu lebih butuh tempat istirahat daripada perjalanan jauh.",
+        "opt3": "Begitu mata terpejam, kamu pergi sangat jauh. Tempat yang tak terjangkau lebih mendebarkan daripada pemandangan biasa."
+      },
+      "q2": {
+        "opt0": "Rasa sakitnya sampai kepadamu sebelum ada solusi. Kamu akan mulai dengan menemaninya.",
+        "opt1": "Alih-alih ikut menangis, kamu melihat apa yang dibutuhkan. Bagimu, bantuan yang tenang juga bentuk kehangatan.",
+        "opt2": "Kamu tidak bisa membiarkan suasana seberat itu. Kamu ingin membuka sedikit celah untuk tawa.",
+        "opt3": "Kamu tidak langsung mendekat. Menurutmu orang yang menangis pun mungkin butuh ruang."
+      },
+      "q3": {
+        "opt0": "Kamu memilih hari ketika langit bergetar daripada hari cerah. Kadang sesuatu yang kuat justru melegakan kepala.",
+        "opt1": "Kamu memilih hujan yang didengar dari dalam. Selagi di luar basah, pikiranmu bisa mengendap.",
+        "opt2": "Kamu memilih beberapa menit terhangat di ujung hari. Langit seperti itu membuat ingin memanggil seseorang.",
+        "opt3": "Tidak melihat semuanya di depan pun tak apa. Kamu lebih suka ruang untuk berkhayal daripada jawaban tegas."
+      },
+      "q4": {
+        "opt0": "Kamu memilih panggung besar, bukan ruang kecil. Kamu ingin ceritamu bergema bagi banyak orang.",
+        "opt1": "Kamu memilih rasa yang tertinggal nada demi nada, bukan bunyi yang megah. Momen yang menyentuh sering kamu kenang lagi.",
+        "opt2": "Lebih dekat ke angin dan air daripada lagu yang ditulis. Kamu membayangkan hidup yang membuat istirahat saat didengar.",
+        "opt3": "Kamu memilih bunyi yang belum punya nama. Kamu tidak ingin mirip lagu yang dikenal semua orang."
+      },
+      "q5": {
+        "opt0": "Mencari kunci pun terasa terlalu lama. Tidak tahu lebih mengganggumu daripada kejutan buruk.",
+        "opt1": "Kuncinya menarik perhatianmu sebelum kotaknya. Baru terasa selesai kalau kamu tahu cara terbukanya.",
+        "opt2": "Kamu menebak lewat rasa sebelum melihat. Firasat yang tak bisa dijelaskan pun kamu hitung sebagai petunjuk.",
+        "opt3": "Kamu bisa membukanya, tapi tidak kamu lakukan. Menurutmu tidak semua hal harus diketahui."
+      },
+      "q6": {
+        "opt0": "Hari yang itu-itu saja lebih melelahkan daripada kerja keras. Kamu butuh hal baru untuk dinanti.",
+        "opt1": "Banyak kata tanpa isi membuatmu lelah. Lebih baik obrolan singkat, asal sungguhan.",
+        "opt2": "Yang berat adalah suasana tegangnya, siapa pun yang benar. Kamu bisa berpikir jernih kalau sudah tenang.",
+        "opt3": "Menyembunyikan diri lebih berat daripada menyesuaikan diri. Di sini ada batas yang tak ingin kamu lepas."
+      },
+      "q7": {
+        "opt0": "Kekuatan itu kamu pakai untuk orang yang sakit, bukan untuk dirimu. Melihat orang membaik adalah imbalannya.",
+        "opt1": "Kamu penasaran pada jarak antara ucapan dan isi hati. Tahu hal yang tersembunyi membuatmu lebih tenang.",
+        "opt2": "Kuat sendirian tidak cukup; kamu ingin mengangkat orang lain juga. Berdiri di depan tidak membuatmu risi.",
+        "opt3": "Kamu tidak ingin terpaku pada satu wujud. Kamu ingin mencoba diri yang berbeda dari hari ini."
+      },
+      "q8": {
+        "opt0": "Bukan tidak suka orang; kamu terisi kembali saat sendiri. Malam tanpa janji itu wajib ada.",
+        "opt1": "Kamu tidak condong ke satu sisi. Porsi hari bersama dan hari sendiri kamu atur sendiri.",
+        "opt2": "Ini mengingatkan pada dua orang yang diam di satu ruangan. Tak perlu bicara, asal ada yang menemani.",
+        "opt3": "Keramaian memberimu tenaga. Kalau ada kabar baik, kamu ingin segera menceritakannya."
+      },
+      "q9": {
+        "opt0": "Kamu ingin melihat dari atas apa yang biasa dilihat dari tanah. Di depan pemandangan baru, rasa ingin tahu mengalahkan takut.",
+        "opt1": "Kamu turun ketika yang lain naik ke permukaan. Kamu percaya ada yang layak dilihat di kedalaman.",
+        "opt2": "Kamu menari di malam hari tanpa penonton. Kamu memilih saat yang indah, bukan yang berguna.",
+        "opt3": "Kamu sampai di tepi yang panas dan tidak mundur. Hal yang menakutkan sepertinya memberimu kekuatan."
+      },
+      "q10": {
+        "opt0": "Bagimu rumah lebih berarti tempat yang membakar semangat daripada tempat yang empuk. Letaknya di mana hal yang kamu cintai berada.",
+        "opt1": "Hal yang dipelajari dan dikumpulkan lama terasa kokoh. Begitu paham, kamu bisa tenang.",
+        "opt2": "Kamu memilih rumah sebagai tempat semuanya pas tanpa benturan. Tidak ada yang harus menonjol.",
+        "opt3": "Tempat yang tidak sepenuhnya diketahui terasa lebih nyaman. Kamu lebih mudah istirahat dengan sudut yang hanya kamu tahu."
+      }
+    },
+    "offNone": "Kesepuluh adegan memberi setidaknya 1 poin ke warna pertama atau keduamu. Tidak ada jawaban yang jauh menyimpang.",
+    "rareText": {
+      "ruby": "Merah Rubi. Kamu melewatkan api, badai, dan gunung berapi. Mungkin hari ini kamu tidak ingin memaksa maju.",
+      "ocean": "Biru Samudra. Kamu tidak memilih laut dalam maupun mempelajari kunci. Mungkin ini hari untuk lewat ringan saja.",
+      "golden": "Kuning Keemasan. Kamu melewatkan humor, matahari terbenam, dan keramaian. Adegan cerah bersama banyak orang kali ini tertinggal.",
+      "emerald": "Hijau Zamrud. Kamu melewatkan padang bunga dan sentuhan yang menyembuhkan. Ada hal lain yang datang sebelum merawat orang.",
+      "violet": "Ungu Violet. Kamu tidak memilih kabut maupun membaca pikiran. Adegan yang jelas mungkin lebih nyaman daripada yang harus ditebak.",
+      "crystal": "Putih Kristal. Kamu melewatkan hujan lembut, keseimbangan, dan harmoni. Kamu lebih suka jawaban yang condong ke satu sisi.",
+      "nebula": "Merah Muda Nebula. Kamu melewatkan galaksi, piano, dan taman mawar. Kamu memilih adegan karena alasan lain, bukan karena berdebar.",
+      "obsidian": "Hitam Obsidian. Kamu tidak memilih waktu sendiri maupun kotak tertutup. Kebanyakan jawabanmu membiarkan semuanya terbuka.",
+      "none": "Tidak ada. Kedelapan warna muncul setidaknya sekali. Kamu berkeliling, tidak menetap di satu suasana."
+    },
+    "use": {
+      "ruby": "Pilih satu hal yang tertunda, tulis langkah pertamanya saja dengan tinta merah, lalu langsung kerjakan.",
+      "ocean": "Taruh benda biru di dekatmu dan luangkan 20 menit untuk mencari tahu hal yang bikin penasaran.",
+      "golden": "Pilih foto yang ada kuningnya, lalu kirim dengan sapaan kepada orang yang terlintas di pikiranmu.",
+      "emerald": "Ambil jalan sedikit memutar yang ada hijaunya, atau siram tanaman dan istirahat lima menit.",
+      "violet": "Nyalakan layar atau lampu ungu dan dengarkan satu lagu yang belum pernah kamu dengar sampai habis.",
+      "crystal": "Kosongkan satu bagian meja sampai tinggal piring putih atau selembar kertas.",
+      "nebula": "Pakai satu benda kecil merah muda supaya penampilan hari ini berbeda dari biasanya.",
+      "obsidian": "Pasang latar hitam dan matikan notifikasi selama satu jam."
+    },
+    "accent": {
+      "ruby": "Tutup dengan sedikit merah: kirim satu balasan yang membuatmu ragu.",
+      "ocean": "Tutup dengan sedikit biru: tulis satu baris tentang hal yang baru kamu ketahui.",
+      "golden": "Tutup dengan sedikit kuning: ceritakan satu hal lucu hari ini kepada seseorang.",
+      "emerald": "Tutup dengan sedikit hijau: buat dua cangkir teh dan berikan satu.",
+      "violet": "Tutup dengan sedikit ungu: catat ide aneh yang muncul, jangan dihapus.",
+      "crystal": "Tutup dengan sedikit putih: coret satu hal yang sudah selesai dari daftar.",
+      "nebula": "Tutup dengan sedikit merah muda: akhiri hari dengan satu lagu kesukaanmu.",
+      "obsidian": "Tutup dengan sedikit hitam: tentukan satu hal yang tidak akan kamu lakukan hari ini."
+    }
+  },
+  "image": {
+    "save": "Simpan gambar warna",
+    "saved": "Gambar tersimpan.",
+    "failed": "Gambar gagal disimpan. Kamu bisa memakai tangkapan layar."
   }
 }

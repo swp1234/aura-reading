@@ -30,25 +30,25 @@
       "opt0": "Sinto a dor profundamente e quero consolá-lo",
       "opt1": "Analiso a situação para oferecer ajuda prática",
       "opt2": "Tento alegrá-lo com calor humano e bom humor",
-      "opt3": "Respeito o espaço, mas envio boas energias em silêncio"
+      "opt3": "Não me aproximo e, em silêncio, deixo a pessoa ter seu espaço"
     },
     "q3": {
-      "text": "Que tipo de clima fala com sua alma?",
-      "opt0": "Uma tempestade com raios -- intensa, poderosa, eletrizante",
-      "opt1": "Chuva suave na janela -- calmante e introspectiva",
+      "text": "Que tipo de clima mais atrai você?",
+      "opt0": "Uma tempestade com raios: intensa, poderosa, eletrizante",
+      "opt1": "Chuva suave na janela: calmante e introspectiva",
       "opt2": "Pôr do sol dourado pintando o céu em tons quentes",
-      "opt3": "Neblina matinal -- misteriosa e serena"
+      "opt3": "Neblina matinal: misteriosa e serena"
     },
     "q4": {
       "text": "Se sua vida fosse uma música, como ela soaria?",
-      "opt0": "Uma sinfonia orquestral épica -- grandiosa e apaixonada",
-      "opt1": "Uma melodia de piano tocante -- profunda e emocional",
-      "opt2": "Sons da natureza com sinos suaves -- tranquila",
-      "opt3": "Música eletrônica ambiente -- futurista e única"
+      "opt0": "Uma sinfonia orquestral épica: grandiosa e apaixonada",
+      "opt1": "Uma melodia de piano tocante: profunda e emocional",
+      "opt2": "Sons da natureza com sinos suaves: tranquila",
+      "opt3": "Música eletrônica ambiente: futurista e única"
     },
     "q5": {
       "text": "Você encontra uma caixa antiga trancada. O que você faz?",
-      "opt0": "Abro na hora -- preciso saber o que tem dentro",
+      "opt0": "Abro na hora: preciso saber o que tem dentro",
       "opt1": "Estudo a fechadura e procuro a chave metodicamente",
       "opt2": "Seguro perto de mim e tento sentir o que tem dentro",
       "opt3": "Deixo como está. Alguns segredos devem permanecer ocultos"
@@ -65,14 +65,14 @@
       "opt0": "Curar as pessoas com um toque",
       "opt1": "Ler mentes e enxergar a verdade",
       "opt2": "Inspirar outros com confiança inabalável",
-      "opt3": "Metamorfose -- me transformar em qualquer coisa que eu imaginar"
+      "opt3": "Metamorfose: me transformar em qualquer coisa que eu imaginar"
     },
     "q8": {
       "text": "Qual é sua relação com a solidão?",
-      "opt0": "Preciso dela -- é quando eu recarrego minhas energias",
-      "opt1": "Gosto de equilíbrio -- um pouco sozinho, um pouco social",
+      "opt0": "Preciso dela: é quando eu recarrego minhas energias",
+      "opt1": "Gosto de equilíbrio: um pouco sozinho, um pouco social",
       "opt2": "Prefiro companhia, mas aprecio momentos de reflexão",
-      "opt3": "Me energizo com pessoas -- quanto mais, melhor"
+      "opt3": "Me energizo com pessoas: quanto mais, melhor"
     },
     "q9": {
       "text": "Um sonho se repete sempre. Sobre o que é?",
@@ -101,11 +101,10 @@
   },
   "result": {
     "kicker": "Sua paleta do jogo",
-    "summary": "Suas escolhas deram mais pontos a {top}; {runner} veio depois.",
     "top": "Paleta principal",
     "runner": "Segunda paleta",
     "formula": "Cada resposta soma 3 pontos à cor principal e 1 à secundária. Empates seguem a ordem exibida.",
-    "boundary": "O resultado descreve apenas este mapeamento fixo, não você.",
+    "boundary": "O sentido de cada cor é uma leitura de brincadeira que o autor escreveu a partir das opções. Nada aqui detecta aura ou personalidade.",
     "next": "Escolha o próximo passo",
     "reflection": "Faça uma reflexão guiada",
     "coffee": "Teste de Cidade MBTI",
@@ -121,5 +120,158 @@
     "title": "O que fazer com as suas cores",
     "p1": "As dez cenas distribuem 40 pontos no total. Um vencedor claro mostra que você voltou a cenas parecidas; um segundo lugar próximo mostra escolhas variadas. No fim, as duas cores aparecem.",
     "p2": "Não há resposta melhor, então siga a primeira reação. Use a paleta no fundo do celular, na roupa ou em um canto do quarto, ou convide alguém para jogar e comparem as cenas escolhidas."
+  },
+  "reading": {
+    "map": "Como seus 40 pontos se dividiram",
+    "mapNote": "A área de cada faixa corresponde aos pontos daquela cor. Os dez círculos pequenos seguem a ordem das suas escolhas.",
+    "evidence": "As respostas que formaram esta cor",
+    "off": "A resposta que fugiu do padrão",
+    "rare": "Uma cor que você nunca escolheu",
+    "today": "Para usar estas cores hoje",
+    "mean": {
+      "ruby": "Ficou com as cenas quentes, como chamas, tempestades e vulcões, e com respostas que agem sem esperar.",
+      "ocean": "Ficou com respostas que vão até o fundo para entender: o mar profundo, estudar a fechadura, conversar de verdade.",
+      "golden": "Ficou com respostas que dividem algo luminoso: o bom humor, o pôr do sol, uma orquestra inteira.",
+      "emerald": "Ficou com respostas que descansam ou cuidam: o campo de flores, o consolo, a cura.",
+      "violet": "Ficou com respostas que imaginam o que não se vê: a neblina, um som eletrônico estranho, ler mentes.",
+      "crystal": "Ficou com respostas que põem as coisas em ordem: a chuva suave, a análise calma, o equilíbrio.",
+      "nebula": "Ficou com respostas que buscam encanto e mudança: as galáxias, o piano, a metamorfose.",
+      "obsidian": "Ficou com respostas que protegem um espaço próprio: o tempo a sós, a caixa fechada."
+    },
+    "balance": {
+      "clear": "A primeira cor está 4 pontos ou mais à frente. Em dez cenas, você voltou várias vezes a um clima parecido.",
+      "close": "A primeira e a segunda estão a 3 pontos ou menos. Uma única escolha diferente poderia ter trocado a ordem.",
+      "tie": "Duas cores têm exatamente a mesma pontuação. Nenhuma ficou na frente, por isso os dois nomes aparecem.",
+      "many": "Três ou mais cores dividem o primeiro lugar. A leitura usa as duas que vêm antes na ordem exibida."
+    },
+    "pair": {
+      "ruby_ocean": "Quando algo desperta sua curiosidade, você mergulha e, já que mergulhou, quer chegar ao fundo.",
+      "ruby_golden": "Você escolheu cenas que animam também quem está ao lado, não só você.",
+      "ruby_emerald": "Você vai na frente onde há risco, mas diminui o passo diante de quem está sofrendo.",
+      "ruby_violet": "Diante do desconhecido, suas respostas deram um passo à frente, não para trás.",
+      "ruby_crystal": "A vontade de começar pegando fogo e a vontade de deixar tudo arrumado se revezaram.",
+      "ruby_nebula": "Você preferiu o coração acelerado a um dia tranquilo. É a combinação que menos suporta o tédio.",
+      "ruby_obsidian": "Queima forte, mas não na frente de qualquer um. O que você quer e onde fica seu limite apareceram com clareza.",
+      "ocean_golden": "Em vez de guardar o que descobriu, você tende a contar de um jeito leve e alegre.",
+      "ocean_emerald": "Antes de consolar, você quer saber direito o que aconteceu.",
+      "ocean_violet": "A explicação visível não bastou, e você foi atrás do sentido escondido embaixo.",
+      "ocean_crystal": "Muitas respostas conferem uma coisa de cada vez. Entender veio antes de se empolgar.",
+      "ocean_nebula": "Curiosidade e emoção apareceram juntas. Quando gosta de algo, você fica olhando por muito tempo.",
+      "ocean_obsidian": "Você escolheu cenas que se aprofundam em silêncio e a sós. Nem tudo que se descobre precisa ser dito.",
+      "golden_emerald": "Fazer rir e deixar descansar apareceram juntos. Você olhou primeiro para o rosto de quem está perto.",
+      "golden_violet": "Você escolheu tanto cenas alegres para dividir quanto cenas estranhas que ninguém conhece. Quer os rostos conhecidos e também o desconhecido.",
+      "golden_crystal": "Você gosta de boa companhia, desde que não fique barulhento demais para ninguém.",
+      "golden_nebula": "Você escolheu momentos em que o clima está no auge. Quando algo é bom, gosta de aproveitar por inteiro.",
+      "golden_obsidian": "Você brilha no meio das pessoas, mas sempre guarda um tempo com a porta fechada.",
+      "emerald_violet": "Suas respostas percebem o que alguém não disse e cuidam disso sem alarde.",
+      "emerald_crystal": "Muitas escolhas criam um lugar onde ninguém precisa brigar. Ficar à vontade valeu mais que vencer.",
+      "emerald_nebula": "Aqui, a emoção dos outros chega rápido. Cenas ternas e cenas comoventes apareceram lado a lado.",
+      "emerald_obsidian": "Você quer ajudar, mas não passa do limite da outra pessoa. Proximidade e distância tiveram lugar.",
+      "violet_crystal": "Você gosta de cenas nebulosas, difíceis de decifrar, e fica em calma dentro delas.",
+      "violet_nebula": "Você pendeu mais para a imaginação que para a realidade. O que ainda não existe atraiu mais do que o que já está aqui.",
+      "violet_obsidian": "Você gosta de um enigma sem precisar resolvê-lo. Deixar no mistério fazia parte do charme.",
+      "crystal_nebula": "Cenas que sacodem e cenas que silenciam se revezaram. Depois da empolgação, você buscou tempo para assentar.",
+      "crystal_obsidian": "Suas respostas foram quietas e sem excesso. Em vez de se meter, você observa a um passo de distância.",
+      "nebula_obsidian": "Muito encanto por dentro, poucas palavras por fora. Emoção e segredo apareceram lado a lado."
+    },
+    "answer": {
+      "q1": {
+        "opt0": "Mesmo no escuro, você notou o que se move. Procurou calor vivo em vez de uma cena parada.",
+        "opt1": "Você imaginou uma imensidão sem fim à vista. Naquele momento, o fundo pareceu mais confortável que o raso.",
+        "opt2": "Você escolheu um chão com sol e flores. Talvez quisesse um lugar para descansar agora, mais que uma viagem.",
+        "opt3": "Você fechou os olhos e foi para muito longe. O inalcançável encantou mais que uma paisagem conhecida."
+      },
+      "q2": {
+        "opt0": "A dor da pessoa chegou antes de qualquer solução. Você começaria ficando ao lado dela.",
+        "opt1": "Antes de chorar junto, você viu o que era preciso. Ajudar com calma também é uma forma de carinho.",
+        "opt2": "Você não conseguiu deixar o ar tão pesado. Quis abrir uma brecha para o riso.",
+        "opt3": "Você não se aproximou logo. Achou que quem chora também pode precisar de espaço."
+      },
+      "q3": {
+        "opt0": "Você preferiu o dia em que o céu treme ao dia limpo. Às vezes, algo forte clareia a cabeça.",
+        "opt1": "Você escolheu a chuva ouvida de dentro. Enquanto lá fora molha, seus pensamentos assentam.",
+        "opt2": "Você escolheu os minutos mais quentes do fim do dia. É um céu para chamar alguém e olhar junto.",
+        "opt3": "Não enxergar tudo à frente estava bem. Você preferiu espaço para imaginar a uma resposta nítida."
+      },
+      "q4": {
+        "opt0": "Você ficou com o palco grande, não com a sala pequena. Gostaria que sua história ecoasse em muita gente.",
+        "opt1": "Você preferiu a emoção que fica nota a nota a um som vistoso. Costuma voltar ao que mexeu com você.",
+        "opt2": "Mais perto do vento e da água que de uma música escrita. Você imaginou uma vida que se ouve descansando.",
+        "opt3": "Você escolheu um som que ainda não tem nome. Não queria parecer uma música que todo mundo conhece."
+      },
+      "q5": {
+        "opt0": "Até procurar a chave era perda de tempo. Não saber incomoda você mais que uma surpresa ruim.",
+        "opt1": "A fechadura interessou antes da caixa. Só fica resolvido quando você sabe como abriu.",
+        "opt2": "Você sentiu antes de olhar. Um palpite sem explicação também contou como pista.",
+        "opt3": "Você podia abrir e não abriu. Não acha que seja preciso saber tudo."
+      },
+      "q6": {
+        "opt0": "O dia repetido cansou mais que o trabalho pesado. Você precisa de algo novo para esperar com vontade.",
+        "opt1": "Muitas palavras sem nada dentro cansam. Você preferia uma conversa curta, mas de verdade.",
+        "opt2": "O difícil era o clima tenso, não importa quem tivesse razão. Você pensa direito quando há calma.",
+        "opt3": "Esconder-se custou mais que se adaptar. Existe aqui um limite de que você não quer abrir mão."
+      },
+      "q7": {
+        "opt0": "Você não usou o poder para si, mas para quem sofre. Ver alguém melhorar é a sua recompensa.",
+        "opt1": "Chamou sua atenção a distância entre o que se diz e o que se pensa. Saber o que está oculto diminui a inquietação.",
+        "opt2": "Ser forte por conta própria não bastava; você queria levantar os outros também. Ficar na frente não incomoda.",
+        "opt3": "Você não quis se fixar em uma forma só. Queria experimentar um eu diferente do de hoje."
+      },
+      "q8": {
+        "opt0": "Não é falta de gosto pelas pessoas: você se recarrega a sós. Uma noite sem planos é indispensável.",
+        "opt1": "Você não pendeu para nenhum lado. A proporção entre companhia e solidão é você quem decide.",
+        "opt2": "Lembra duas pessoas em silêncio no mesmo cômodo. Não é preciso falar, basta ter alguém por perto.",
+        "opt3": "O movimento deu força a você. Quando acontece algo bom, a vontade é contar logo para alguém."
+      },
+      "q9": {
+        "opt0": "Você quis ver de cima o que costuma ver do chão. Diante de uma paisagem nova, a curiosidade venceu o medo.",
+        "opt1": "Você desceu onde outros subiriam. Confiou que havia algo para ver lá no fundo.",
+        "opt2": "Você dançou à noite, sem ninguém olhando. Escolheu um momento bonito em vez de um útil.",
+        "opt3": "Você foi até a beira quente e não recuou. O que assusta parece dar força a você."
+      },
+      "q10": {
+        "opt0": "Para você, lar é o que aquece por dentro, mais que o que é confortável. Fica onde está o que você ama.",
+        "opt1": "O que foi aprendido e acumulado com o tempo trouxe firmeza. Quando você entende, relaxa.",
+        "opt2": "Você escolheu como lar um lugar onde tudo se encaixa sem choque. Ninguém precisa se destacar.",
+        "opt3": "Um lugar que não se conhece por inteiro pareceu mais confortável. Você descansa melhor com um canto só seu."
+      }
+    },
+    "offNone": "As dez cenas deram ao menos 1 ponto à sua primeira ou segunda cor. Nenhuma resposta se afastou muito.",
+    "rareText": {
+      "ruby": "Vermelho Rubi. Você passou direto pelas chamas, pela tempestade e pelo vulcão. Talvez hoje não desse vontade de forçar o passo.",
+      "ocean": "Azul Oceano. Você não escolheu o mar profundo nem estudar a fechadura. Talvez fosse dia de passar de leve pelas coisas.",
+      "golden": "Dourado Solar. Você passou direto pelo bom humor, pelo pôr do sol e pela multidão. A alegria em grupo ficou para trás desta vez.",
+      "emerald": "Verde Esmeralda. Você passou direto pelo campo de flores e pelo toque que cura. Algo veio antes de cuidar de alguém.",
+      "violet": "Violeta Púrpura. Você não escolheu a neblina nem ler mentes. Talvez uma cena clara fosse melhor que uma para adivinhar.",
+      "crystal": "Branco Cristal. Você passou direto pela chuva, pelo equilíbrio e pela harmonia. Gostou mais de respostas que pendem para um lado.",
+      "nebula": "Rosa Nebulosa. Você passou direto pelas galáxias, pelo piano e pelo jardim de rosas. Escolheu por outros motivos que não o encanto.",
+      "obsidian": "Negro Obsidiana. Você não escolheu o tempo a sós nem a caixa fechada. A maioria das respostas deixou as coisas abertas.",
+      "none": "Nenhuma. As oito cores apareceram ao menos uma vez. Você circulou por vários climas sem ficar em um só."
+    },
+    "use": {
+      "ruby": "Escolha algo que vem adiando, escreva em vermelho só o primeiro passo e faça agora.",
+      "ocean": "Deixe algo azul por perto e gaste 20 minutos pesquisando uma curiosidade recente.",
+      "golden": "Escolha uma foto com amarelo e mande com um oi para quem vier à sua cabeça.",
+      "emerald": "Faça um caminho um pouco mais longo por onde haja verde, ou regue uma planta e descanse cinco minutos.",
+      "violet": "Ligue uma tela ou luz violeta e ouça até o fim uma música que você não conhece.",
+      "crystal": "Libere uma parte da mesa até sobrar só um prato ou um papel branco.",
+      "nebula": "Use um detalhe rosa para deixar a roupa de hoje diferente do habitual.",
+      "obsidian": "Coloque um fundo preto e desligue as notificações por uma hora."
+    },
+    "accent": {
+      "ruby": "Termine com um toque de vermelho: envie aquela resposta que você está hesitando em mandar.",
+      "ocean": "Termine com um toque de azul: anote em uma linha algo que acabou de aprender.",
+      "golden": "Termine com um toque de amarelo: conte a alguém uma coisa engraçada de hoje.",
+      "emerald": "Termine com um toque de verde: faça duas xícaras de chá e ofereça uma.",
+      "violet": "Termine com um toque de violeta: anote a ideia estranha que surgir, sem apagar.",
+      "crystal": "Termine com um toque de branco: risque da lista algo que já terminou.",
+      "nebula": "Termine com um toque de rosa: feche o dia com uma música que você ama.",
+      "obsidian": "Termine com um toque de preto: decida uma coisa que não vai fazer hoje."
+    }
+  },
+  "image": {
+    "save": "Salvar imagem das cores",
+    "saved": "Imagem salva.",
+    "failed": "Não foi possível salvar a imagem. Você também pode fazer uma captura de tela."
   }
 }

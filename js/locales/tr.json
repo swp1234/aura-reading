@@ -30,25 +30,25 @@
       "opt0": "Acısını derinden hisseder, onu teselli etmek isterim",
       "opt1": "Durumu analiz eder, pratik yardım öneririm",
       "opt2": "Sıcaklık ve mizahla moralini düzeltmeye çalışırım",
-      "opt3": "Alanına saygı gösterir ama sessizce iyi enerji gönderirim"
+      "opt3": "Yaklaşmam, sessizce ona alan bırakırım"
     },
     "q3": {
-      "text": "Hangi hava durumu ruhunla konuşur?",
-      "opt0": "Gök gürültüsü fırtınası -- ham, güçlü, elektrikli",
-      "opt1": "Camda yumuşak yağmur -- sakinleştirici ve iç gözlemci",
+      "text": "Hangi hava seni en çok çeker?",
+      "opt0": "Gök gürültüsü fırtınası: ham, güçlü, elektrikli",
+      "opt1": "Camda yumuşak yağmur: sakinleştirici ve iç gözlemci",
       "opt2": "Gökyüzünü sıcak tonlarla boyayan altın gün batımı",
-      "opt3": "Sabah sisi -- gizemli ve huzurlu"
+      "opt3": "Sabah sisi: gizemli ve huzurlu"
     },
     "q4": {
       "text": "Hayatın bir müzik parçası olsaydı, nasıl duyulurdu?",
-      "opt0": "Epik bir orkestra senfonisi -- görkemli ve tutkulu",
-      "opt1": "Etkileyici bir piyano melodisi -- derin ve duygusal",
-      "opt2": "Doğa sesleri ve yumuşak çıngıraklarla -- huzur verici",
-      "opt3": "Elektronik ambient müzik -- futuristik ve benzersiz"
+      "opt0": "Epik bir orkestra senfonisi: görkemli ve tutkulu",
+      "opt1": "Etkileyici bir piyano melodisi: derin ve duygusal",
+      "opt2": "Doğa sesleri ve yumuşak çıngıraklarla: huzur verici",
+      "opt3": "Elektronik ambient müzik: futuristik ve benzersiz"
     },
     "q5": {
       "text": "Kilitli eski bir kutu buldun. Ne yaparsın?",
-      "opt0": "Hemen açarım -- içinde ne var bilmem lazım",
+      "opt0": "Hemen açarım: içinde ne var bilmem lazım",
       "opt1": "Kilidi inceler, anahtarı metodik şekilde ararım",
       "opt2": "Yakınımda tutar, içinde ne olduğunu hissetmeye çalışırım",
       "opt3": "Olduğu gibi bırakırım. Bazı sırlar gizli kalmalı"
@@ -65,14 +65,14 @@
       "opt0": "Dokunarak başkalarına şifa vermek",
       "opt1": "Zihin okuma ve gerçeği görme",
       "opt2": "Sarsılmaz özgüvenle başkalarını ilham etmek",
-      "opt3": "Şekil değiştirme -- hayal ettiğim her şeye dönüşmek"
+      "opt3": "Şekil değiştirme: hayal ettiğim her şeye dönüşmek"
     },
     "q8": {
       "text": "Yalnızlıkla ilişkin nasıl?",
-      "opt0": "Ona ihtiyacım var -- enerji topladığım zamanlar yalnızken",
-      "opt1": "Denge severim -- biraz yalnızlık, biraz sosyallik",
+      "opt0": "Ona ihtiyacım var: enerji topladığım zamanlar yalnızken",
+      "opt1": "Denge severim: biraz yalnızlık, biraz sosyallik",
       "opt2": "Birlikte olmayı tercih ederim ama sessiz düşünceyi de severim",
-      "opt3": "İnsanlarla enerji topluyorum -- ne kadar çok, o kadar iyi"
+      "opt3": "İnsanlarla enerji topluyorum: ne kadar çok, o kadar iyi"
     },
     "q9": {
       "text": "Tekrarlayan bir rüya görüyorsun. Ne hakkında?",
@@ -101,11 +101,10 @@
   },
   "result": {
     "kicker": "Oyun paletin",
-    "summary": "Seçimlerin en çok puanı {top} paletine verdi; {runner} ikinci oldu.",
     "top": "Birinci palet",
     "runner": "İkinci palet",
     "formula": "Her yanıt ana renge 3, ikincil renge 1 puan ekler. Eşitlikte gösterilen sıra kullanılır.",
-    "boundary": "Sonuç yalnızca sabit oyun eşlemesini anlatır, seni değil.",
+    "boundary": "Renklerin anlamı, yazarın seçeneklere bakarak yazdığı eğlencelik bir yorumdur. Burada ne aura ne de kişilik okunur.",
     "next": "Bir sonraki adımı seç",
     "reflection": "Rehberli düşünme yap",
     "coffee": "MBTI Şehir Testi",
@@ -121,5 +120,158 @@
     "title": "Renklerinizle neler yapabilirsiniz",
     "p1": "On sahne toplam 40 puan dağıtır. Açık ara bir birinci, benzer sahneleri seçtiğinizi; yakın bir ikinci ise seçimlerinizin karışık olduğunu gösterir. Sonunda iki renk de görünür.",
     "p2": "Daha iyi bir yanıt yoktur, ilk tepkinize uyun. Paleti telefon arka planında, kıyafette ya da odanızın bir köşesinde kullanın veya bir arkadaşınıza oynatıp seçtiğiniz sahneleri karşılaştırın."
+  },
+  "reading": {
+    "map": "40 puanın nasıl dağıldı",
+    "mapNote": "Her bandın alanı o rengin aldığı puana karşılık gelir. Çevredeki on küçük daire seçimlerinin sırasını izler.",
+    "evidence": "Bu rengi oluşturan yanıtlar",
+    "off": "Diğerlerinden ayrılan yanıt",
+    "rare": "Hiç seçmediğin renk",
+    "today": "Bu renkleri bugün kullan",
+    "mean": {
+      "ruby": "Alev, fırtına, yanardağ gibi sıcak sahnelere ve beklemeden harekete geçen yanıtlara verildi.",
+      "ocean": "Dibe kadar inen yanıtlara verildi: derin okyanus, kilidi incelemek, gerçek sohbet.",
+      "golden": "Parlak bir şeyi paylaşan yanıtlara verildi: mizah, gün batımı, koca bir orkestra.",
+      "emerald": "Dinlendiren ya da ilgilenen yanıtlara verildi: çiçekli çayır, teselli, şifa.",
+      "violet": "Görünmeyeni sezen yanıtlara verildi: sis, yabancı elektronik sesler, zihin okuma.",
+      "crystal": "Dağınıklığı toparlayan yanıtlara verildi: yumuşak yağmur, sakin analiz, denge.",
+      "nebula": "Heyecan ve değişim arayan yanıtlara verildi: galaksiler, piyano, şekil değiştirme.",
+      "obsidian": "Kendi alanını koruyan yanıtlara verildi: yalnız geçen zaman, kapalı bırakılan kutu."
+    },
+    "balance": {
+      "clear": "Birinci renk 4 puan ya da daha fazla önde. On sahne boyunca hep benzer bir havaya döndün.",
+      "close": "Birinci ile ikinci arasında en fazla 3 puan var. Tek bir farklı seçim sırayı değiştirebilirdi.",
+      "tie": "İki rengin puanı tam olarak aynı. Hiçbiri önde değil, bu yüzden iki ad da yazıldı.",
+      "many": "Üç ya da daha fazla renk birinciliği paylaşıyor. Aşağıdaki yorum, gösterilen sırada önce gelen ikisini kullanır."
+    },
+    "pair": {
+      "ruby_ocean": "Merak ettiğin şeye hemen dalıyorsun, daldıktan sonra da dibini görmek istiyorsun.",
+      "ruby_golden": "Yalnız seni değil, yanındakileri de coşturan sahneleri seçtin.",
+      "ruby_emerald": "Riskli yerde öne geçiyorsun, ama incinmiş birinin karşısında yavaşlıyorsun.",
+      "ruby_violet": "Bilinmeyenin karşısında yanıtların geri değil, bir adım ileri gitti.",
+      "ruby_crystal": "Ateş gibi başlama isteği ile her şeyi düzene koyma isteği sırayla ortaya çıktı.",
+      "ruby_nebula": "Sakin bir gün yerine kalbi hızlandıran sahneleri seçtin. Can sıkıntısına en az dayanan ikili bu.",
+      "ruby_obsidian": "Güçlü yanıyor, ama herkesin önünde değil. Ne istediğin de sınırın da netti.",
+      "ocean_golden": "Derinde bulduğunu kendine saklamak yerine hafif ve neşeli bir dille anlatmaya yatkınsın.",
+      "ocean_emerald": "Teselli etmeden önce gerçekten ne olduğunu bilmek istiyorsun.",
+      "ocean_violet": "Görünen açıklama yetmedi, altında saklanan anlamın peşine düştün.",
+      "ocean_crystal": "Yanıtlarının çoğu her şeyi tek tek yokluyor. Anlamak, heyecandan önce geldi.",
+      "ocean_nebula": "Merak ile kabaran duygular birlikte çıktı. Bir şeyi sevince ona uzun uzun bakıyorsun.",
+      "ocean_obsidian": "Sessizce ve tek başına derinleşen sahneleri seçtin. Öğrendiğin her şeyi anlatman gerekmiyor.",
+      "golden_emerald": "Güldürmek de dinlendirmek de yanıtlarında var. Önce yanındakinin yüzüne baktın.",
+      "golden_violet": "Hem paylaşılan aydınlık sahneleri hem de kimsenin bilmediği yabancı sahneleri seçtin. Tanıdık yüzleri de bilinmeyeni de istiyorsun.",
+      "golden_crystal": "Kimseyi rahatsız edecek kadar gürültü olmadıkça hoş bir ortamı seviyorsun.",
+      "golden_nebula": "Havanın en yoğun olduğu anları seçtin. Güzel bir anı doyasıya yaşamak istiyorsun.",
+      "golden_obsidian": "İnsanların arasında parlıyorsun, ama kapıyı kapatıp dinleneceğin bir akşamı mutlaka ayırıyorsun.",
+      "emerald_violet": "Yanıtların söylenmeyeni fark ediyor ve ona sessizce özen gösteriyor.",
+      "emerald_crystal": "Seçimlerinin çoğu kavga gerektirmeyen bir yer kuruyor. Rahat olmak, kazanmaktan önemliydi.",
+      "emerald_nebula": "Başkalarının duyguları burada çabuk bulaşıyor. Şefkatli ve dokunaklı sahneler yan yana çıktı.",
+      "emerald_obsidian": "Yardım etmek istiyorsun ama karşındakinin sınırını aşmıyorsun. Yakınlığa da mesafeye de yer var.",
+      "violet_crystal": "Bulanık, anlaşılması zor sahneleri seviyor ve onların içinde sakin kalıyorsun.",
+      "violet_nebula": "Gerçekten çok hayale yöneldin. Henüz var olmayan, önünde durandan daha çekici geldi.",
+      "violet_obsidian": "Bilmeceyi seviyorsun ama çözmek zorunda hissetmiyorsun. Yanıtsız kalmasının da bir tadı vardı.",
+      "crystal_nebula": "İnsanı sarsan sahnelerle sessiz sahneler sırayla geldi. Coşkunun ardından durulacak zaman aradın.",
+      "crystal_obsidian": "Yanıtların sessiz ve sadeydi. Araya girmek yerine bir adım öteden izliyorsun.",
+      "nebula_obsidian": "İçinde büyük bir heyecan, dışarıda az söz. Duygu ile sır yan yana çıktı."
+    },
+    "answer": {
+      "q1": {
+        "opt0": "Karanlıkta bile önce kıpırdayanı gördün. Durgun bir görüntü yerine canlı bir sıcaklık aradın.",
+        "opt1": "Ucu görünmeyen bir genişlik düşündün. O anda derin yer, sığ sudan daha rahat geldi.",
+        "opt2": "Güneşli ve çiçekli bir toprak seçtin. Belki uzağa gitmekten çok şimdi dinlenecek bir yere ihtiyacın vardı.",
+        "opt3": "Gözünü kapatır kapatmaz çok uzağa gittin. Ulaşılmaz yer, tanıdık manzaradan daha heyecan vericiydi."
+      },
+      "q2": {
+        "opt0": "Çözümden önce onun acısı sana ulaştı. İşe yanında durarak başlardın.",
+        "opt1": "Birlikte ağlamak yerine neye ihtiyaç olduğuna baktın. Sakince yardım etmek de sence bir şefkat biçimi.",
+        "opt2": "Ağır havayı öylece bırakamadın. Gülmek için küçük bir aralık açmak istedin.",
+        "opt3": "Hemen yaklaşmadın. Ağlayan birinin de kendi alanına ihtiyacı olabileceğini düşündün."
+      },
+      "q3": {
+        "opt0": "Açık hava yerine gökyüzünün sarsıldığı günü seçtin. Bazen güçlü bir şey insanın kafasını boşaltır.",
+        "opt1": "İçeriden dinlenen yağmuru seçtin. Dışarısı ıslanırken düşüncelerin duruluyor.",
+        "opt2": "Günün sonundaki en sıcak birkaç dakikayı seçtin. Böyle bir göğe bakmak için birini çağırmak istersin.",
+        "opt3": "Önünü tam görememek sorun değildi. Net bir yanıttan çok hayal kurmaya yer kalmasını sevdin."
+      },
+      "q4": {
+        "opt0": "Küçük oda yerine büyük sahnenin sesini seçtin. Hikâyenin pek çok kişide yankılanmasını istersin.",
+        "opt1": "Gösterişli ses yerine nota nota kalan duyguyu seçtin. Seni etkileyen anlara sık sık dönüyorsun.",
+        "opt2": "Yazılmış bir ezgiden çok rüzgâra ve suya yakın. Dinlerken dinlendiren bir hayat düşündün.",
+        "opt3": "Henüz adı olmayan bir ses seçtin. Herkesin bildiği bir şarkıya benzemek istemedin."
+      },
+      "q5": {
+        "opt0": "Anahtar aramak bile uzun geldi. Bilmemek seni kötü bir sürprizden daha çok rahatsız ediyor.",
+        "opt1": "Kutudan önce kilidin yapısı ilgini çekti. Nasıl açıldığını bilince iş tamam oluyor.",
+        "opt2": "Bakmadan önce hissederek tahmin ettin. Açıklayamadığın bir sezgiyi de ipucu saydın.",
+        "opt3": "Açabilirdin ama açmadın. Sence her şeyi bilmek gerekmiyor."
+      },
+      "q6": {
+        "opt0": "Hep aynı geçen gün, zor işten daha çok yordu. Dört gözle bekleyeceğin yeni bir şey gerekiyor.",
+        "opt1": "İçi boş uzun sözler seni yoruyor. Kısa da olsa gerçek bir konuşmayı yeğlersin.",
+        "opt2": "Kim haklı olursa olsun, zor gelen gergin havanın kendisiydi. Ortalık sakinleşince iyi düşünüyorsun.",
+        "opt3": "Kendini gizlemek, uyum sağlamaktan daha ağır geldi. Burada vazgeçmek istemediğin bir sınır var."
+      },
+      "q7": {
+        "opt0": "Gücü kendin için değil, canı yananlar için kullandın. Birinin iyileştiğini görmek sana yetiyor.",
+        "opt1": "Söylenen ile düşünülen arasındaki fark ilgini çekti. Saklı kalanı bilince daha az huzursuz oluyorsun.",
+        "opt2": "Tek başına güçlü olmak yetmedi, başkalarını da ayağa kaldırmak istedin. Önde durmak seni rahatsız etmiyor.",
+        "opt3": "Tek bir biçime bağlı kalmak istemedin. Bugünkünden farklı bir hâlini denemek istedin."
+      },
+      "q8": {
+        "opt0": "Mesele insanları sevmemek değil, yalnızken yeniden doluyorsun. Plansız bir akşam şart.",
+        "opt1": "Hiçbir yana kaymadın. Birlikte ve yalnız geçen günlerin oranını kendin ayarlıyorsun.",
+        "opt2": "Aynı odada sessizce oturan iki kişiyi andırıyor. Konuşmak şart değil, yanında biri olsun yeter.",
+        "opt3": "Kalabalık sana güç verdi. Güzel bir şey olunca hemen birine anlatmak istiyorsun."
+      },
+      "q9": {
+        "opt0": "Yerden gördüklerine yukarıdan bakmak istedin. Hiç görmediğin manzara karşısında merak korkuyu yendi.",
+        "opt1": "Başkaları yüzeye çıkarken sen aşağı indin. Derinde görülecek bir şey olduğuna güvendin.",
+        "opt2": "Gece, kimse bakmazken dans ettin. Yararlı bir an yerine güzel bir an seçtin.",
+        "opt3": "Sıcak kenara kadar gidip geri çekilmedin. Korkutan şey sana güç veriyor gibi."
+      },
+      "q10": {
+        "opt0": "Ev senin için rahat olandan çok içini ısıtan yer. Sevdiğin iş neredeyse orası.",
+        "opt1": "Uzun sürede öğrenilip biriken şeyler sağlam geldi. Anlayınca için rahatlıyor.",
+        "opt2": "Her şeyin çarpışmadan birbirine uyduğu yeri ev seçtin. Kimsenin öne çıkması gerekmiyor.",
+        "opt3": "Tümüyle bilinmeyen bir yer sana daha rahat geldi. Yalnız senin bildiğin bir köşe olunca daha iyi dinleniyorsun."
+      }
+    },
+    "offNone": "On sahnenin hepsi birinci ya da ikinci rengine en az 1 puan verdi. Çok uzağa düşen bir yanıt yok.",
+    "rareText": {
+      "ruby": "Yakut Kırmızısı. Alevi, fırtınayı ve yanardağı geçtin. Bugün var gücünle yüklenmek çekici gelmemiş olabilir.",
+      "ocean": "Okyanus Mavisi. Ne derin okyanusu ne de kilidi incelemeyi seçtin. Belki de her şeyin üzerinden hafifçe geçme günüydü.",
+      "golden": "Altın Sarısı. Mizahı, gün batımını ve kalabalığı geçtin. Çok kişiyle paylaşılan neşeli sahneler bu kez geride kaldı.",
+      "emerald": "Zümrüt Yeşili. Çiçekli çayırı ve şifa veren eli geçtin. Birine bakmaktan önce gelen başka bir şey vardı.",
+      "violet": "Eflatun Moru. Ne sisi ne de zihin okumayı seçtin. Tahmin gerektiren sahne yerine açık olanı daha rahat gelmiş olabilir.",
+      "crystal": "Kristal Beyazı. Yumuşak yağmuru, dengeyi ve uyumu geçtin. Bir yana eğilen yanıtları daha çok sevdin.",
+      "nebula": "Bulutsu Pembesi. Galaksileri, piyanoyu ve gül bahçesini geçtin. Sahneleri heyecandan başka nedenlerle seçtin.",
+      "obsidian": "Obsidyen Siyahı. Ne yalnız zamanı ne de kapalı kutuyu seçtin. Yanıtlarının çoğu her şeyi açık bıraktı.",
+      "none": "Yok. Sekiz rengin hepsi en az bir kez çıktı. Tek bir havada kalmayıp dolaştın."
+    },
+    "use": {
+      "ruby": "Ertelediğin bir işi seç, yalnız ilk adımını kırmızıyla yaz ve hemen yap.",
+      "ocean": "Yanına mavi bir şey koy ve son günlerde merak ettiğin bir konuyu 20 dakika araştır.",
+      "golden": "İçinde sarı olan bir fotoğraf seç ve aklına gelen kişiye bir selamla gönder.",
+      "emerald": "Yeşillik olan biraz uzun yoldan yürü ya da bir bitkiyi sulayıp beş dakika dinlen.",
+      "violet": "Mor bir ekran ya da ışık aç ve hiç duymadığın bir şarkıyı sonuna kadar dinle.",
+      "crystal": "Masanın bir bölümünü boşalt, yalnızca beyaz bir tabak ya da kâğıt kalsın.",
+      "nebula": "Küçük pembe bir parçayla bugünkü kıyafetini her zamankinden farklı yap.",
+      "obsidian": "Siyah bir arka plan ayarla ve bildirimleri bir saat kapat."
+    },
+    "accent": {
+      "ruby": "Sonuna biraz kırmızı kat: kararsız kaldığın o yanıtı gönder.",
+      "ocean": "Sonuna biraz mavi kat: yeni öğrendiğin bir şeyi tek satırla yaz.",
+      "golden": "Sonuna biraz sarı kat: bugünden komik bir şeyi birine anlat.",
+      "emerald": "Sonuna biraz yeşil kat: iki bardak çay hazırla ve birini ikram et.",
+      "violet": "Sonuna biraz mor kat: aklına gelen tuhaf fikri silmeden yaz.",
+      "crystal": "Sonuna biraz beyaz kat: biten bir işi listenden çiz.",
+      "nebula": "Sonuna biraz pembe kat: günü sevdiğin bir şarkıyla kapat.",
+      "obsidian": "Sonuna biraz siyah kat: bugün yapmayacağın bir şeye karar ver."
+    }
+  },
+  "image": {
+    "save": "Renk resmini kaydet",
+    "saved": "Resim kaydedildi.",
+    "failed": "Resim kaydedilemedi. Ekran görüntüsü de alabilirsin."
   }
 }
