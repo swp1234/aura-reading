@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Aura Color Studio | DopaBrain",
+    "title": "Aura Color Test - Find Your Two Colors in 10 Questions | DopaBrain",
     "description": "Choose ten imagined scenes and get an authored color-palette match from a disclosed point system. Entertainment only."
   },
   "a11y": {
@@ -10,7 +10,7 @@
     "loading": "Loading..."
   },
   "app": {
-    "title": "Aura Color Studio",
+    "title": "Aura Color Test",
     "subtitle": "Pick the scene that feels most appealing in ten imaginative prompts.",
     "method": "Method: each choice gives 3 points to one palette and 1 point to another. The highest total wins; ties follow the displayed palette order.",
     "boundary": "This is an authored entertainment game. It does not detect an aura, energy field, personality, compatibility, or mental state.",

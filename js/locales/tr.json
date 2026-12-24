@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Aura Renk Stüdyosu | DopaBrain",
+    "title": "Aura Rengi Testi - 10 soruda iki rengin | DopaBrain",
     "description": "On hayali sahne seç ve açık puan kuralıyla hazırlanmış renk paletini gör. Yalnızca eğlence."
   },
   "a11y": {
@@ -10,7 +10,7 @@
     "loading": "Yükleniyor..."
   },
   "app": {
-    "title": "Aura Color Studio",
+    "title": "Aura Rengi Testi",
     "subtitle": "On hayali soruda sana en çekici gelen sahneyi seç.",
     "method": "Yöntem: her seçim bir palete 3, diğerine 1 puan verir. En yüksek toplam kazanır; eşitlikte gösterilen sıra kullanılır.",
     "boundary": "Bu, yazarın hazırladığı bir eğlence oyunudur. Aura, enerji alanı, kişilik, uyum veya ruhsal durum ölçmez.",

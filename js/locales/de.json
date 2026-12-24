@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Aura-Farbstudio | DopaBrain",
+    "title": "Aura-Farben-Test - Deine zwei Farben in 10 Fragen | DopaBrain",
     "description": "Wähle zehn erfundene Szenen und erhalte eine Palette nach einem offenen Punktesystem. Nur Unterhaltung."
   },
   "a11y": {
@@ -10,7 +10,7 @@
     "loading": "Laden..."
   },
   "app": {
-    "title": "Aura Color Studio",
+    "title": "Aura-Farben-Test",
     "subtitle": "Wähle in zehn Fantasiefragen die ansprechendste Szene.",
     "method": "Methode: Jede Wahl gibt einer Palette 3 und einer anderen 1 Punkt. Die höchste Summe gewinnt; Gleichstände folgen der angezeigten Reihenfolge.",
     "boundary": "Dies ist ein verfasstes Unterhaltungsspiel. Es erkennt keine Aura, Energiefelder, Persönlichkeit, Kompatibilität oder psychischen Zustände.",

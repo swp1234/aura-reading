@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Studio de couleurs aura | DopaBrain",
+    "title": "Test de couleur d’aura - vos deux couleurs en 10 questions | DopaBrain",
     "description": "Choisissez dix scènes imaginaires et obtenez une palette créée avec un barème visible. Divertissement uniquement."
   },
   "a11y": {
@@ -10,7 +10,7 @@
     "loading": "Chargement…"
   },
   "app": {
-    "title": "Aura Color Studio",
+    "title": "Test de couleur d’aura",
     "subtitle": "Choisissez la scène la plus attirante parmi dix questions imaginaires.",
     "method": "Méthode : chaque choix donne 3 points à une palette et 1 à une autre. Le total le plus élevé gagne ; les égalités suivent l’ordre affiché.",
     "boundary": "Ce jeu de divertissement est une création éditoriale. Il ne détecte ni aura, ni champ énergétique, ni personnalité, ni compatibilité, ni état mental.",

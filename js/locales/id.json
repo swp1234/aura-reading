@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Studio Warna Aura | DopaBrain",
+    "title": "Tes Warna Aura - Temukan Dua Warnamu dalam 10 Pertanyaan | DopaBrain",
     "description": "Pilih sepuluh adegan imajinatif dan lihat palet buatan dengan aturan poin terbuka. Hanya hiburan."
   },
   "a11y": {
@@ -10,7 +10,7 @@
     "loading": "Memuat..."
   },
   "app": {
-    "title": "Aura Color Studio",
+    "title": "Tes Warna Aura",
     "subtitle": "Pilih adegan yang paling menarik dalam sepuluh pertanyaan imajinatif.",
     "method": "Metode: tiap pilihan memberi 3 poin ke satu palet dan 1 ke palet lain. Skor tertinggi menang; seri mengikuti urutan tampilan.",
     "boundary": "Ini permainan hiburan buatan penulis. Tidak mendeteksi aura, medan energi, kepribadian, kecocokan, atau kondisi mental.",

@@ -1,4 +1,4 @@
-const CACHE='aura-reading-v9-answer-reading',V='?v=20261225-1',BASE='/aura-reading/';
+const CACHE='aura-reading-v10-answer-reading',V='?v=20261225-3',BASE='/aura-reading/';
 const ASSETS=[BASE,BASE+'index.html',BASE+'css/style.css'+V,BASE+'js/app.js'+V,BASE+'js/i18n.js'+V,...['ko','en','zh','hi','ru','ja','es','pt','id','tr','de','fr'].map(x=>BASE+'js/locales/'+x+'.json'+V),BASE+'manifest.json'+V,BASE+'icon-192.svg',BASE+'icon-512.svg'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)));self.skipWaiting()});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('aura-reading-')&&key!==CACHE).map(key=>caches.delete(key)))));self.clients.claim()});
