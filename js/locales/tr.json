@@ -19,70 +19,70 @@
   "quiz": {
     "label": "SORU",
     "q1": {
-      "text": "Gozlerini kapatip derin nefes aldiginda ne goruyorsun?",
-      "opt0": "Karanlikta dans eden alevler",
+      "text": "Gözlerini kapatıp derin nefes aldığında ne görüyorsun?",
+      "opt0": "Karanlıkta dans eden alevler",
       "opt1": "Ufka kadar uzanan sonsuz derin bir okyanus",
-      "opt2": "Yaban cicekleriyle dolu gunesli bir cayir",
-      "opt3": "Donen galaksiler ve uzak yildizlar"
+      "opt2": "Yaban çiçekleriyle dolu güneşli bir çayır",
+      "opt3": "Dönen galaksiler ve uzak yıldızlar"
     },
     "q2": {
-      "text": "Bir yabanci yanina oturup aglamaya basliyor. Icgudusel tepkin ne olur?",
-      "opt0": "Acisini derinden hisseder, onu teselli etmek isterim",
-      "opt1": "Durumu analiz eder, pratik yardim oneriririm",
-      "opt2": "Sicaklik ve mizahla moralini duzeltmeye calisirim",
-      "opt3": "Alanina saygi gosterir ama sessizce iyi enerji gonderirim"
+      "text": "Bir yabancı yanına oturup ağlamaya başlıyor. İçgüdüsel tepkin ne olur?",
+      "opt0": "Acısını derinden hisseder, onu teselli etmek isterim",
+      "opt1": "Durumu analiz eder, pratik yardım öneririm",
+      "opt2": "Sıcaklık ve mizahla moralini düzeltmeye çalışırım",
+      "opt3": "Alanına saygı gösterir ama sessizce iyi enerji gönderirim"
     },
     "q3": {
-      "text": "Hangi hava durumu ruhunla konusur?",
-      "opt0": "Gok gurultusu firtinasi -- ham, guclu, elektrikli",
-      "opt1": "Camda yumusak yagmur -- sakinlestirici ve ic gozlemci",
-      "opt2": "Gokyuzunu sicak tonlarla boyayan altin gun batimi",
+      "text": "Hangi hava durumu ruhunla konuşur?",
+      "opt0": "Gök gürültüsü fırtınası -- ham, güçlü, elektrikli",
+      "opt1": "Camda yumuşak yağmur -- sakinleştirici ve iç gözlemci",
+      "opt2": "Gökyüzünü sıcak tonlarla boyayan altın gün batımı",
       "opt3": "Sabah sisi -- gizemli ve huzurlu"
     },
     "q4": {
-      "text": "Hayatin bir muzik parcasi olsaydi, nasil duyulurdu?",
-      "opt0": "Epik bir orkestra senfonisi -- gorkemli ve tutkulu",
+      "text": "Hayatın bir müzik parçası olsaydı, nasıl duyulurdu?",
+      "opt0": "Epik bir orkestra senfonisi -- görkemli ve tutkulu",
       "opt1": "Etkileyici bir piyano melodisi -- derin ve duygusal",
-      "opt2": "Doga sesleri ve yumusak cingiraklarla -- huzur verici",
-      "opt3": "Elektronik ambient muzik -- futuristik ve benzersiz"
+      "opt2": "Doğa sesleri ve yumuşak çıngıraklarla -- huzur verici",
+      "opt3": "Elektronik ambient müzik -- futuristik ve benzersiz"
     },
     "q5": {
-      "text": "Kilitli eski bir kutu buldun. Ne yaparsin?",
-      "opt0": "Hemen acarim -- icinde ne var bilmem lazim",
-      "opt1": "Kilidi inceler, anahtari metodik sekilde ararim",
-      "opt2": "Yakinimda tutar, icinde ne oldugunu hissetmeye calisirim",
-      "opt3": "Oldugu gibi birakirim. Bazi sirlar gizli kalmali"
+      "text": "Kilitli eski bir kutu buldun. Ne yaparsın?",
+      "opt0": "Hemen açarım -- içinde ne var bilmem lazım",
+      "opt1": "Kilidi inceler, anahtarı metodik şekilde ararım",
+      "opt2": "Yakınımda tutar, içinde ne olduğunu hissetmeye çalışırım",
+      "opt3": "Olduğu gibi bırakırım. Bazı sırlar gizli kalmalı"
     },
     "q6": {
-      "text": "Enerjini en cok ne tuketiyor?",
+      "text": "Enerjini en çok ne tüketiyor?",
       "opt0": "Heyecan olmadan rutine saplanmak",
-      "opt1": "Asla derinlesmeyen yuzeysel sohbetler",
-      "opt2": "Catisma ve olumsuz ortamlar",
-      "opt3": "Uyum saglamaya ve kendimi gizlemeye zorlanmak"
+      "opt1": "Asla derinleşmeyen yüzeysel sohbetler",
+      "opt2": "Çatışma ve olumsuz ortamlar",
+      "opt3": "Uyum sağlamaya ve kendimi gizlemeye zorlanmak"
     },
     "q7": {
-      "text": "Bir super gucle uyandiyorsun. Hangisi sana en cok uyar?",
-      "opt0": "Dokunarak baskalarina sifa vermek",
-      "opt1": "Zihin okuma ve gercegi gorme",
-      "opt2": "Sarsilmaz ozguvenle baskalarini ilham etmek",
-      "opt3": "Sekil degistirme -- hayal ettigim her seye donusmek"
+      "text": "Bir süper güçle uyanıyorsun. Hangisi sana en çok uyar?",
+      "opt0": "Dokunarak başkalarına şifa vermek",
+      "opt1": "Zihin okuma ve gerçeği görme",
+      "opt2": "Sarsılmaz özgüvenle başkalarını ilham etmek",
+      "opt3": "Şekil değiştirme -- hayal ettiğim her şeye dönüşmek"
     },
     "q8": {
-      "text": "Yalnizlikla iliskin nasil?",
-      "opt0": "Ona ihtiyacim var -- enerji topladim zamanlar yalnizken",
-      "opt1": "Denge severim -- biraz yalnizlik, biraz sosyallik",
-      "opt2": "Birlikte olmayi tercih ederim ama sessiz dusunceyi de severim",
-      "opt3": "Insanlarla enerji topluyorum -- ne kadar cok, o kadar iyi"
+      "text": "Yalnızlıkla ilişkin nasıl?",
+      "opt0": "Ona ihtiyacım var -- enerji topladığım zamanlar yalnızken",
+      "opt1": "Denge severim -- biraz yalnızlık, biraz sosyallik",
+      "opt2": "Birlikte olmayı tercih ederim ama sessiz düşünceyi de severim",
+      "opt3": "İnsanlarla enerji topluyorum -- ne kadar çok, o kadar iyi"
     },
     "q9": {
-      "text": "Tekrarlayan bir riya goruyorsun. Ne hakkinda?",
-      "opt0": "Daglarin ustunde kutup isiklariyla aydinlanmis gokyuzunde ucmak",
-      "opt1": "Isildayan bir sualti krallligina dalmak",
-      "opt2": "Yildiz isigi altinda gul bahcesinde dans etmek",
-      "opt3": "Bir yanardagin kenarinda korkusuzca durmak"
+      "text": "Tekrarlayan bir rüya görüyorsun. Ne hakkında?",
+      "opt0": "Dağların üstünde kutup ışıklarıyla aydınlanmış gökyüzünde uçmak",
+      "opt1": "Işıldayan bir sualtı krallığına dalmak",
+      "opt2": "Yıldız ışığı altında gül bahçesinde dans etmek",
+      "opt3": "Bir yanardağın kenarında korkusuzca durmak"
     },
     "q10": {
-      "text": "Sana en cok ev hissi veren kelimeyi sec:",
+      "text": "Sana en çok ev hissi veren kelimeyi seç:",
       "opt0": "Tutku",
       "opt1": "Bilgelik",
       "opt2": "Uyum",
@@ -92,8 +92,8 @@
   "palette": {
     "ruby": "Yakut Kirmizisi",
     "ocean": "Okyanus Mavisi",
-    "golden": "Altin Sarisi",
-    "emerald": "Zumrut Yesili",
+    "golden": "Altın Sarısı",
+    "emerald": "Zümrüt Yeşili",
     "violet": "Eflatun Moru",
     "crystal": "Kristal Beyazi",
     "nebula": "Bulutsu Pembesi",
