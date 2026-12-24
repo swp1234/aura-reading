@@ -26,8 +26,8 @@
       "opt3": "Des galaxies tourbillonnantes et des étoiles lointaines"
     },
     "q2": {
-      "text": "Un inconnu s'assoit à côté de vous et commence à pleurer. Quel est votre instinct ?",
-      "opt0": "Je ressens profondément sa douleur et je veux le réconforter",
+      "text": "Un inconnu s'assoit à côté de vous et commence à pleurer. Quelle est votre première réaction ?",
+      "opt0": "Je ressens profondément sa douleur et je veux apporter du réconfort",
       "opt1": "J'analyse la situation pour offrir une aide pratique",
       "opt2": "J'essaie de lui remonter le moral avec chaleur et humour",
       "opt3": "Je garde mes distances et lui laisse de la place en silence"
@@ -40,28 +40,28 @@
       "opt3": "Un brouillard matinal : mystérieux et serein"
     },
     "q4": {
-      "text": "Si votre vie était un morceau de musique, à quoi ressemblerait-elle ?",
+      "text": "Si votre vie était un morceau de musique, à quoi ressemblerait-il ?",
       "opt0": "Une symphonie orchestrale épique : grandiose et passionnée",
       "opt1": "Une mélodie de piano envoûtante : profonde et émotionnelle",
       "opt2": "Des sons de la nature mélangés à des carillons doux : paisibles",
       "opt3": "De la musique électronique ambiante : futuriste et unique"
     },
     "q5": {
-      "text": "Vous trouvez une boîte ancienne verrouillée. Que faites-vous ?",
+      "text": "Vous trouvez une vieille boîte fermée à clé. Que faites-vous ?",
       "opt0": "Je l'ouvre immédiatement : j'ai besoin de savoir",
-      "opt1": "J'étudie la serrure, trouve la clé méthodiquement",
-      "opt2": "Je la tiens près de moi et essaie de sentir ce qu'il y a à l'intérieur",
+      "opt1": "J'étudie la serrure et je cherche la clé avec méthode",
+      "opt2": "Je la tiens près de moi et j'essaie de sentir ce qu'il y a à l'intérieur",
       "opt3": "Je la laisse. Certains secrets doivent rester cachés"
     },
     "q6": {
-      "text": "Qu'est-ce qui draine le plus votre énergie ?",
-      "opt0": "Être coincé dans la routine sans excitation",
+      "text": "Qu'est-ce qui vous prend le plus d'énergie ?",
+      "opt0": "La routine, sans rien d’excitant",
       "opt1": "Des conversations superficielles qui ne vont jamais en profondeur",
       "opt2": "Les conflits et les environnements négatifs",
-      "opt3": "Être forcé de se conformer et de cacher qui je suis"
+      "opt3": "Devoir rentrer dans le moule et cacher qui je suis"
     },
     "q7": {
-      "text": "Vous vous réveillez avec un superpouvoir. Lequel résonne le plus ?",
+      "text": "Vous vous réveillez avec un superpouvoir. Lequel vous parle le plus ?",
       "opt0": "Guérir les autres par le toucher",
       "opt1": "Lire dans les pensées et voir la vérité",
       "opt2": "Inspirer les autres avec une confiance inébranlable",
@@ -69,20 +69,20 @@
     },
     "q8": {
       "text": "Quelle est votre relation avec la solitude ?",
-      "opt0": "J'en ai besoin : le temps seul est quand je me recharge",
-      "opt1": "J'aime l'équilibre : un peu seul, un peu social",
+      "opt0": "J'en ai besoin : c'est là que je me recharge",
+      "opt1": "J'aime l'équilibre : un peu pour moi, un peu avec les autres",
       "opt2": "Je préfère la compagnie mais j'apprécie la réflexion tranquille",
-      "opt3": "Je suis énergisé par les gens : plus il y en a, mieux c'est"
+      "opt3": "Les gens me donnent de l'énergie : plus il y en a, mieux c'est"
     },
     "q9": {
-      "text": "Un rêve continue de se répéter. De quoi s'agit-il ?",
-      "opt0": "Voler à travers des cieux illuminés d'aurores au-dessus des montagnes",
+      "text": "Un rêve revient sans cesse. De quoi parle-t-il ?",
+      "opt0": "Voler au-dessus des montagnes, dans un ciel illuminé d'aurores",
       "opt1": "Plonger dans un royaume sous-marin lumineux",
       "opt2": "Danser dans un jardin de roses sous la lumière des étoiles",
       "opt3": "Se tenir au bord d'un volcan, sans peur"
     },
     "q10": {
-      "text": "Choisissez le mot qui vous semble le plus comme chez vous :",
+      "text": "Choisissez le mot qui ressemble le plus à un chez-soi :",
       "opt0": "Passion",
       "opt1": "Sagesse",
       "opt2": "Harmonie",
@@ -118,7 +118,7 @@
   },
   "help": {
     "title": "Que faire de vos couleurs",
-    "p1": "Les dix scènes répartissent 40 points au total. Un gagnant net signifie que vous êtes revenu à des scènes proches ; un second tout près montre des choix variés. Les deux couleurs s’affichent à la fin.",
+    "p1": "Les dix scènes répartissent 40 points au total. Un gagnant net signifie que vous avez souvent choisi des scènes proches ; un second tout près montre des choix variés. Les deux couleurs s’affichent à la fin.",
     "p2": "Il n’y a pas de meilleure réponse : suivez votre première réaction. Utilisez la palette pour un fond d’écran, une tenue ou un coin de pièce, ou faites jouer quelqu’un et comparez les scènes choisies."
   },
   "reading": {
@@ -139,7 +139,7 @@
       "obsidian": "Attribuée aux réponses qui protègent un espace à soi : le temps en solitaire, la boîte laissée fermée."
     },
     "balance": {
-      "clear": "La première couleur a au moins 4 points d’avance. Au fil des dix scènes, vous êtes souvent revenu à une même ambiance.",
+      "clear": "La première couleur a au moins 4 points d’avance. Au fil des dix scènes, vous avez souvent retrouvé une même ambiance.",
       "close": "Trois points au plus séparent la première de la deuxième. Un seul choix différent aurait pu les inverser.",
       "tie": "Deux couleurs ont exactement le même score. Aucune ne passe devant, les deux noms sont donc affichés.",
       "many": "Trois couleurs ou plus se partagent la première place. La lecture retient les deux premières dans l’ordre affiché."
@@ -179,13 +179,13 @@
         "opt0": "Même dans le noir, vous avez vu ce qui bouge. Vous cherchiez une chaleur vivante plus qu’une image immobile.",
         "opt1": "Vous avez imaginé une étendue sans fin. À cet instant, la profondeur était plus confortable que le bord.",
         "opt2": "Vous avez choisi un sol avec du soleil et des fleurs. Peut-être vouliez-vous un endroit où souffler plus qu’un voyage.",
-        "opt3": "Les yeux fermés, vous êtes parti très loin. L’inaccessible attirait plus qu’un paysage familier."
+        "opt3": "Les yeux fermés, vous avez filé très loin. L’inaccessible attirait plus qu’un paysage familier."
       },
       "q2": {
-        "opt0": "Sa douleur vous a touché avant toute solution. Vous commenceriez par rester à ses côtés.",
+        "opt0": "Vous avez senti sa douleur avant toute solution. Vous commenceriez par rester à ses côtés.",
         "opt1": "Avant de pleurer avec cette personne, vous avez cherché ce qu’il fallait. Aider calmement est aussi une tendresse.",
         "opt2": "Vous ne pouviez pas laisser l’air aussi lourd. Vous vouliez ouvrir une petite place au rire.",
-        "opt3": "Vous ne vous êtes pas approché tout de suite. Vous avez pensé qu’une personne en pleurs peut aussi avoir besoin d’espace."
+        "opt3": "Vous avez d’abord gardé un peu de distance. Vous avez pensé qu’une personne en pleurs peut aussi avoir besoin d’espace."
       },
       "q3": {
         "opt0": "Vous avez préféré le jour où le ciel tremble au temps clair. Parfois, quelque chose de fort vide la tête.",
@@ -195,13 +195,13 @@
       },
       "q4": {
         "opt0": "Vous avez pris la grande scène plutôt que la petite salle. Vous aimeriez que votre histoire résonne chez beaucoup de gens.",
-        "opt1": "Vous avez préféré l’émotion qui reste note après note au son brillant. Vous revenez souvent à ce qui vous a remué.",
+        "opt1": "Vous avez préféré l’émotion qui reste note après note au son brillant. Vous revenez souvent à ce qui vous a fait vibrer.",
         "opt2": "Plus près du vent et de l’eau que d’un air écrit. Vous avez imaginé une vie qui repose quand on l’écoute.",
         "opt3": "Vous avez choisi un son qui n’a pas encore de nom. Vous ne vouliez pas ressembler à un air connu de tous."
       },
       "q5": {
         "opt0": "Même chercher la clé semblait trop long. Ne pas savoir vous gêne plus qu’une mauvaise surprise.",
-        "opt1": "La serrure vous a intéressé avant la boîte. Ce n’est fini que lorsque vous savez comment elle s’ouvre.",
+        "opt1": "La serrure a retenu votre attention avant la boîte. Ce n’est fini que lorsque vous savez comment elle s’ouvre.",
         "opt2": "Vous avez deviné au toucher avant de regarder. Une intuition sans explication comptait comme un indice.",
         "opt3": "Vous pouviez l’ouvrir et vous ne l’avez pas fait. Pour vous, il n’est pas nécessaire de tout savoir."
       },
@@ -215,7 +215,7 @@
         "opt0": "Vous avez donné ce pouvoir à ceux qui souffrent, pas à vous. Voir quelqu’un aller mieux est votre récompense.",
         "opt1": "L’écart entre les mots et les pensées vous intriguait. Connaître la part cachée vous rassure.",
         "opt2": "Devenir fort dans son coin ne suffisait pas ; vous vouliez relever les autres aussi. Être devant ne vous déplaît pas.",
-        "opt3": "Vous ne vouliez pas être figé dans une seule forme. Vous aviez envie d’essayer un autre vous que celui d’aujourd’hui."
+        "opt3": "Vous ne vouliez pas d’une seule forme pour toujours. Vous aviez envie d’essayer un autre vous que celui d’aujourd’hui."
       },
       "q8": {
         "opt0": "Ce n’est pas que vous n’aimez pas les gens : vous vous rechargez en solo. Une soirée sans projet est indispensable.",
@@ -225,20 +225,20 @@
       },
       "q9": {
         "opt0": "Vous vouliez voir d’en haut ce que l’on voit du sol. Devant un paysage inconnu, la curiosité a battu la peur.",
-        "opt1": "Vous êtes descendu là où d’autres remonteraient. Vous pensiez qu’il y avait quelque chose à voir au fond.",
+        "opt1": "Vous avez plongé là où d’autres remonteraient. Vous pensiez qu’il y avait quelque chose à voir au fond.",
         "opt2": "Vous avez dansé la nuit, sans témoin. Vous avez choisi un beau moment plutôt qu’un moment utile.",
-        "opt3": "Vous êtes allé au bord brûlant sans reculer. Ce qui fait peur semble vous donner de la force."
+        "opt3": "Vous avez marché jusqu’au bord brûlant sans reculer. Ce qui fait peur semble vous donner de la force."
       },
       "q10": {
         "opt0": "Pour vous, un chez-soi enflamme plus qu’il ne berce. Il se trouve là où est ce que vous aimez.",
         "opt1": "Ce qui s’apprend et s’accumule avec le temps vous a paru solide. Quand vous comprenez, vous vous détendez.",
         "opt2": "Vous avez choisi comme chez-vous un lieu où tout s’accorde sans heurt. Personne n’a besoin de briller.",
-        "opt3": "Un lieu qui n’est pas entièrement connu vous semblait plus facile. Vous vous reposez mieux avec un coin connu de vous seul."
+        "opt3": "Un lieu qui n’est pas entièrement connu vous semblait plus facile. Vous vous reposez mieux avec un coin que personne d’autre ne connaît."
       }
     },
     "offNone": "Les dix scènes ont donné au moins 1 point à votre première ou deuxième couleur. Aucune réponse ne s’en est beaucoup éloignée.",
     "rareText": {
-      "ruby": "Rouge Rubis. Vous êtes passé devant les flammes, l’orage et le volcan sans vous arrêter. Pousser fort ne tentait peut-être pas aujourd’hui.",
+      "ruby": "Rouge Rubis. Vous avez laissé les flammes, l’orage et le volcan sans vous arrêter. Pousser fort ne tentait peut-être pas aujourd’hui.",
       "ocean": "Bleu Océan. Vous n’avez pris ni l’océan profond ni l’étude de la serrure. C’était peut-être un jour pour survoler les choses.",
       "golden": "Jaune Doré. Vous avez laissé l’humour, le coucher de soleil et la foule. Les scènes gaies à plusieurs sont passées après cette fois.",
       "emerald": "Vert Émeraude. Vous avez laissé la prairie fleurie et la main qui guérit. Autre chose est passé avant le soin des autres.",

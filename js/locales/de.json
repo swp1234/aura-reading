@@ -13,20 +13,20 @@
     "title": "Aura-Farben-Test",
     "subtitle": "Wähle in zehn Fantasiefragen die ansprechendste Szene.",
     "method": "Methode: Jede Wahl gibt einer Palette 3 und einer anderen 1 Punkt. Die höchste Summe gewinnt; Gleichstände folgen der angezeigten Reihenfolge.",
-    "boundary": "Dies ist ein verfasstes Unterhaltungsspiel. Es erkennt keine Aura, Energiefelder, Persönlichkeit, Kompatibilität oder psychischen Zustände.",
+    "boundary": "Dies ist ein selbst geschriebenes Unterhaltungsspiel. Es erkennt keine Aura, Energiefelder, Persönlichkeit, Kompatibilität oder psychischen Zustände.",
     "start": "Farbspiel starten"
   },
   "quiz": {
     "label": "FRAGE",
     "q1": {
-      "text": "Wenn du deine Augen schließt und tief atmest, was siehst du?",
+      "text": "Wenn du die Augen schließt und tief atmest, was siehst du?",
       "opt0": "Flackernde Flammen, die in der Dunkelheit tanzen",
       "opt1": "Endloser tiefer Ozean, der sich bis zum Horizont erstreckt",
       "opt2": "Eine sonnenbeschienene Wiese voller Wildblumen",
       "opt3": "Wirbelnde Galaxien und ferne Sterne"
     },
     "q2": {
-      "text": "Ein Fremder setzt sich neben dich und beginnt zu weinen. Was ist dein Instinkt?",
+      "text": "Eine fremde Person setzt sich neben dich und beginnt zu weinen. Was ist dein erster Impuls?",
       "opt0": "Ich fühle den Schmerz mit und möchte trösten",
       "opt1": "Ich analysiere die Situation, um praktische Hilfe anzubieten",
       "opt2": "Ich versuche, die Stimmung mit Wärme und Humor aufzuhellen",
@@ -48,38 +48,38 @@
     },
     "q5": {
       "text": "Du findest eine alte verschlossene Kiste. Was machst du?",
-      "opt0": "Breche sie sofort auf: ich muss es wissen",
-      "opt1": "Untersuche das Schloss, finde methodisch den Schlüssel",
-      "opt2": "Halte sie nah und versuche zu fühlen, was drinnen ist",
-      "opt3": "Lasse sie. Manche Geheimnisse sollten verborgen bleiben"
+      "opt0": "Ich breche sie sofort auf: Ich muss es wissen",
+      "opt1": "Ich untersuche das Schloss und suche in Ruhe den Schlüssel",
+      "opt2": "Ich halte sie nah an mich und versuche zu fühlen, was drin ist",
+      "opt3": "Ich lasse sie zu. Manche Geheimnisse sollten verborgen bleiben"
     },
     "q6": {
       "text": "Was raubt dir am meisten Energie?",
-      "opt0": "In der Routine festzustecken ohne Aufregung",
+      "opt0": "In der Routine festzustecken, ohne etwas Aufregendes",
       "opt1": "Oberflächliche Gespräche, die nie in die Tiefe gehen",
       "opt2": "Konflikte und negative Umgebungen",
-      "opt3": "Gezwungen zu sein, mich anzupassen und zu verstecken, wer ich bin"
+      "opt3": "Mich anpassen und verstecken zu müssen, wer ich bin"
     },
     "q7": {
-      "text": "Du wachst mit einer Superkraft auf. Welche resoniert am meisten?",
+      "text": "Du wachst mit einer Superkraft auf. Welche spricht dich am meisten an?",
       "opt0": "Andere mit einer Berührung heilen",
       "opt1": "Gedanken lesen und die Wahrheit sehen",
       "opt2": "Andere mit unerschütterlichem Selbstvertrauen inspirieren",
       "opt3": "Gestaltwandeln: alles werden, was ich mir vorstelle"
     },
     "q8": {
-      "text": "Was ist deine Beziehung zur Einsamkeit?",
-      "opt0": "Ich sehne mich danach: Alleinsein ist, wenn ich auftanke",
-      "opt1": "Ich mag Balance: etwas allein, etwas sozial",
+      "text": "Wie geht es dir mit dem Alleinsein?",
+      "opt0": "Ich sehne mich danach: Allein tanke ich auf",
+      "opt1": "Ich mag Balance: mal allein, mal unter Leuten",
       "opt2": "Ich bevorzuge Gesellschaft, genieße aber stille Reflexion",
-      "opt3": "Menschen energetisieren mich: je mehr, desto besser"
+      "opt3": "Menschen geben mir Energie: je mehr, desto besser"
     },
     "q9": {
       "text": "Ein Traum wiederholt sich immer wieder. Wovon handelt er?",
-      "opt0": "Fliegen durch von Polarlichtern erleuchtete Himmel über Bergen",
-      "opt1": "Tauchen in ein leuchtendes Unterwasserkönigreich",
-      "opt2": "Tanzen in einem Rosengarten unter Sternenlicht",
-      "opt3": "Am Rand eines Vulkans stehen, ohne Angst"
+      "opt0": "Ein Flug über die Berge, durch einen Himmel voller Polarlichter",
+      "opt1": "Ein Tauchgang in ein leuchtendes Unterwasserreich",
+      "opt2": "Ein Tanz im Rosengarten unter Sternenlicht",
+      "opt3": "Ohne Angst am Rand eines Vulkans stehen"
     },
     "q10": {
       "text": "Wähle das Wort, das sich am meisten wie Zuhause anfühlt:",
