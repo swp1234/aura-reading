@@ -14,7 +14,8 @@
     "subtitle": "Wähle in zehn Fantasiefragen die ansprechendste Szene.",
     "method": "Methode: Jede Wahl gibt einer Palette 3 und einer anderen 1 Punkt. Die höchste Summe gewinnt; Gleichstände folgen der angezeigten Reihenfolge.",
     "boundary": "Dies ist ein selbst geschriebenes Unterhaltungsspiel. Es erkennt keine Aura, Energiefelder, Persönlichkeit, Kompatibilität oder psychischen Zustände.",
-    "start": "Farbspiel starten"
+    "start": "Farbspiel starten",
+    "how": "So funktioniert es"
   },
   "quiz": {
     "label": "FRAGE",

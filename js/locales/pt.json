@@ -14,7 +14,8 @@
     "subtitle": "Escolha a cena mais atraente em dez perguntas imaginárias.",
     "method": "Método: cada escolha soma 3 pontos a uma paleta e 1 a outra. Vence o maior total; empates seguem a ordem exibida.",
     "boundary": "É um jogo de entretenimento autoral. Não detecta aura, campo de energia, personalidade, compatibilidade ou estado mental.",
-    "start": "Iniciar jogo de cores"
+    "start": "Iniciar jogo de cores",
+    "how": "Como funciona"
   },
   "quiz": {
     "label": "PERGUNTA",

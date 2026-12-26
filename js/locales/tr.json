@@ -14,7 +14,8 @@
     "subtitle": "On hayali soruda sana en çekici gelen sahneyi seç.",
     "method": "Yöntem: her seçim bir palete 3, diğerine 1 puan verir. En yüksek toplam kazanır; eşitlikte gösterilen sıra kullanılır.",
     "boundary": "Bu, yazarın hazırladığı bir eğlence oyunudur. Aura, enerji alanı, kişilik, uyum veya ruhsal durum ölçmez.",
-    "start": "Renk oyununu başlat"
+    "start": "Renk oyununu başlat",
+    "how": "Nasıl çalışır?"
   },
   "quiz": {
     "label": "SORU",

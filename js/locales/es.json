@@ -14,7 +14,8 @@
     "subtitle": "Elige la escena que más te atraiga en diez preguntas imaginarias.",
     "method": "Método: cada elección suma 3 puntos a una paleta y 1 a otra. Gana el total más alto; los empates siguen el orden mostrado.",
     "boundary": "Es un juego de entretenimiento creado por el autor. No detecta auras, campos de energía, personalidad, compatibilidad ni estados mentales.",
-    "start": "Iniciar juego de color"
+    "start": "Iniciar juego de color",
+    "how": "Cómo funciona"
   },
   "quiz": {
     "label": "PREGUNTA",

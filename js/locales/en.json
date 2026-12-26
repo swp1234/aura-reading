@@ -14,7 +14,8 @@
     "subtitle": "Pick the scene that feels most appealing in ten imaginative prompts.",
     "method": "Method: each choice gives 3 points to one palette and 1 point to another. The highest total wins; ties follow the displayed palette order.",
     "boundary": "This is an authored entertainment game. It does not detect an aura, energy field, personality, compatibility, or mental state.",
-    "start": "Start color play"
+    "start": "Start color play",
+    "how": "How this works"
   },
   "quiz": {
     "label": "QUESTION",

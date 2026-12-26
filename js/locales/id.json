@@ -14,7 +14,8 @@
     "subtitle": "Pilih adegan yang paling menarik dalam sepuluh pertanyaan imajinatif.",
     "method": "Metode: tiap pilihan memberi 3 poin ke satu palet dan 1 ke palet lain. Skor tertinggi menang; seri mengikuti urutan tampilan.",
     "boundary": "Ini permainan hiburan buatan penulis. Permainan ini tidak mendeteksi aura, medan energi, kepribadian, kecocokan, atau kondisi mental.",
-    "start": "Mulai permainan warna"
+    "start": "Mulai permainan warna",
+    "how": "Cara kerjanya"
   },
   "quiz": {
     "label": "PERTANYAAN",

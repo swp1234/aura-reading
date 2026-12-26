@@ -14,7 +14,8 @@
     "subtitle": "Choisissez la scène la plus attirante parmi dix questions imaginaires.",
     "method": "Méthode : chaque choix donne 3 points à une palette et 1 à une autre. Le total le plus élevé gagne ; les égalités suivent l’ordre affiché.",
     "boundary": "Ce jeu de divertissement est une création éditoriale. Il ne détecte ni aura, ni champ énergétique, ni personnalité, ni compatibilité, ni état mental.",
-    "start": "Lancer le jeu de couleurs"
+    "start": "Lancer le jeu de couleurs",
+    "how": "Comment ça marche"
   },
   "quiz": {
     "label": "QUESTION",
