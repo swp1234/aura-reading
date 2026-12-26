@@ -112,8 +112,8 @@
     "retry": "Tekrar oyna"
   },
   "share": {
-    "button": "Tarafsız bağlantıyı paylaş",
-    "text": "Bu on sahneli renk paleti oyununu dene.",
+    "button": "Testi arkadaşlarına gönder",
+    "text": "Auran ne renk olurdu? On sahnede seçimini yap ve gör.",
     "success": "Bağlantı kopyalandı.",
     "unavailable": "Şu an paylaşılamıyor."
   },

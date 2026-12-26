@@ -112,8 +112,8 @@
     "retry": "Jogar novamente"
   },
   "share": {
-    "button": "Compartilhar link neutro",
-    "text": "Experimente este jogo de paletas com dez cenas.",
+    "button": "Enviar o teste a amigos",
+    "text": "De que cor seria a sua aura? Escolha em dez cenas e descubra.",
     "success": "Link copiado.",
     "unavailable": "Não foi possível compartilhar."
   },

@@ -112,8 +112,8 @@
     "retry": "Play again"
   },
   "share": {
-    "button": "Share neutral link",
-    "text": "Try this ten-scene color-palette game.",
+    "button": "Send the test to friends",
+    "text": "What color would your aura be? Pick your way through ten scenes and see.",
     "success": "Link copied.",
     "unavailable": "Sharing is unavailable."
   },

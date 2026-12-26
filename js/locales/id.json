@@ -112,8 +112,8 @@
     "retry": "Main lagi"
   },
   "share": {
-    "button": "Bagikan tautan netral",
-    "text": "Coba permainan palet warna sepuluh adegan ini.",
+    "button": "Kirim tes ke teman",
+    "text": "Apa warna auramu? Pilih jawaban di sepuluh adegan dan lihat hasilnya.",
     "success": "Tautan sudah disalin.",
     "unavailable": "Belum bisa dibagikan saat ini."
   },

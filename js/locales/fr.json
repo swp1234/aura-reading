@@ -112,8 +112,8 @@
     "retry": "Rejouer"
   },
   "share": {
-    "button": "Partager un lien neutre",
-    "text": "Essayez ce jeu de palettes en dix scènes.",
+    "button": "Envoyer le test à des amis",
+    "text": "De quelle couleur serait votre aura ? Dix scènes, dix choix, et vous le saurez.",
     "success": "Lien copié.",
     "unavailable": "Partage indisponible."
   },

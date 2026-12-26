@@ -112,8 +112,8 @@
     "retry": "Noch einmal"
   },
   "share": {
-    "button": "Neutralen Link teilen",
-    "text": "Probiere dieses Farbpaletten-Spiel mit zehn Szenen.",
+    "button": "Test an Freunde schicken",
+    "text": "Welche Farbe hätte deine Aura? Triff in zehn Szenen deine Wahl und sieh nach.",
     "success": "Link kopiert.",
     "unavailable": "Teilen ist nicht verfügbar."
   },
